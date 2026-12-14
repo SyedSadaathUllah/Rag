@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Local RAG Engine — Test Console</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Local CPU RAG Engine</h1>
+    <div id="status-bar">Checking backend...</div>
+  </header>
+
+  <main>
+    <!-- Section A: PDF Upload & Document List -->
+    <section class="card">
+      <h2>A. PDF Upload &amp; Knowledge Base</h2>
+      <div class="row">
+        <input type="file" id="pdf-files" accept=".pdf" multiple />
+        <button id="upload-btn">Upload &amp; Index</button>
+        <button id="refresh-docs-btn" class="secondary">Refresh</button>
+      </div>
+      <div id="upload-status" class="muted"></div>
+      <table id="docs-table">
+        <thead>
+          <tr>
+            <th>Select</th>
+            <th>Filename</th>
+            <th>Status</th>
+            <th>Pages</th>
+            <th>Chunks</th>
+            <th>Duration (ms)</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Section F: Model & Test Settings -->
+    <section class="card">
+      <h2>F. Model &amp; Retrieval Settings</h2>
+      <div class="grid">
+        <label>Ollama Model
+          <select id="model-select"></select>
+        </label>
+        <label>Retrieval Mode
+          <select id="mode-select">
+            <option value="hybrid" selected>hybrid</option>
+            <option value="semantic">semantic</option>
+            <option value="keyword">keyword</option>
+          </select>
+        </label>
+        <label>Top K
+          <input type="number" id="top-k" value="15" min="1" max="50" />
+        </label>
+        <label>Rerank Top K
+          <input type="number" id="rerank-top-k" value="5" min="1" max="20" />
+        </label>
+        <label>Context Window
+          <input type="number" id="ctx-size" value="4096" min="512" max="16384" step="512" />
+        </label>
+        <label>Max Tokens
+          <input type="number" id="max-tokens" value="256" min="32" max="2048" step="32" />
+        </label>
+        <label>CPU Threads
+          <input type="number" id="num-threads" value="4" min="1" max="8" />
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="rerank-enabled" checked />
+          Enable Reranking
+        </label>
+      </div>
+    </section>
+
+    <!-- Section B & D: Ask a Question + Retrieval-Only Testing -->
+    <section class="card">
+      <h2>B &amp; D. Ask a Question / Test Retrieval Only</h2>
+      <textarea id="question-input" rows="3" placeholder="Ask a question about the uploaded PDFs..."></textarea>
+      <div class="row">
+        <button id="ask-btn">Ask (Stream)</button>
+        <button id="retrieval-btn" class="secondary">Test Retrieval Only</button>
+        <button id="stop-btn" class="danger" disabled>Stop Generation</button>
+        <button id="clear-btn" class="secondary">Clear</button>
+      </div>
+      <div id="citation-status" class="muted"></div>
+      <pre id="answer-output" class="output-box"></pre>
+    </section>
+
+    <!-- Section C: Source References -->
+    <section class="card">
+      <h2>C. Source References</h2>
+      <div id="sources-list" class="muted">No sources yet.</div>
+    </section>
+
+    <!-- Section E: Performance Metrics -->
+    <section class="card">
+      <h2>E. Performance Metrics (Actual Measured)</h2>
+      <table id="metrics-table">
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

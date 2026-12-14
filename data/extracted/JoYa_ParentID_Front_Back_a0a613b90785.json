@@ -1,0 +1,83 @@
+{
+  "document_id": "JoYa_ParentID_Front_Back_a0a613b90785",
+  "file_path": "/home/syed/Desktop/Rag model/RAG/data/pdfs/JoYa_ParentID_Front_Back.pdf",
+  "file_name": "JoYa_ParentID_Front_Back.pdf",
+  "total_pages": 2,
+  "ocr_pages": [
+    1,
+    2
+  ],
+  "extraction_method": "pymupdf+ocr",
+  "metadata": {
+    "file_name": "JoYa_ParentID_Front_Back.pdf",
+    "total_pages": 2,
+    "format": "PDF 1.4",
+    "producer": "Skia/PDF m154"
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "NOI TRUSA DRIVERLICENSE Aflliton Expires INDEF\nCAROLINA Retired\n4DLN000027084290 aClass C RICA AT\n1YATES Pay Grade Rank MWR,Commissary Authorized Patronage CES-U\n2CYNTHIA DANETTE E8 MSG Unlimited Exchange RicA\n268CRYSTAL SPRINGDR\nSANFRD,NC273326603 Agency/Department\nArmy\n3Date of birth NSex 18Eyes\n11/09/1956 BRO RME\n16 Height\n5'-02\" BRO YATES,\n9aEnd 12Restr NONE CYNTHIA DANETTE VICE\nNONE ETERA\nNOW 4alssDUP 4hExp UNIFORME UNIT\n5DD0041508536 07/16/2025 11/09/2027",
+      "char_count": 465,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "NOI TRUSA DRIVERLICENSE Aflliton Expires INDEF\nCAROLINA Retired\n4DLN000027084290 aClass C RICA AT\n1YATES Pay Grade Rank MWR,Commissary Authorized Patronage CES-U\n2CYNTHIA DANETTE E8 MSG Unlimited Exchange RicA\n268CRYSTAL SPRINGDR\nSANFRD,NC273326603 Agency/Department\nArmy\n3Date of birth NSex 18Eyes\n11/09/1956 BRO RME\n16 Height\n5'-02\" BRO YATES,\n9aEnd 12Restr NONE CYNTHIA DANETTE VICE\nNONE ETERA\nNOW 4alssDUP 4hExp UNIFORME UNIT\n5DD0041508536 07/16/2025 11/09/2027",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 2,
+      "text": "04E25262AB6C8000006511\nMedical\nCLASS:C-Anynoncommerclalsinglevehicl withaGVWRof less tnan26001bsA VerifyEligibility\nvaicletowingavahiolewhichhasacombinedGVWRoflessthan26001hsoperated\nbgadriver t8yrsorolder.\nENDORSEMENTS:NONE\nRESTRICTIONS:NONE\n1956NOV09- 1049881912 DoD ID Number Beneits Number Effective Date\n001833733-00 2021OCT12\n★\n0180100305839755\nCVN1993 PropertyofU.s.Government DDUSID210001108",
+      "char_count": 399,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "04E25262AB6C8000006511\nMedical\nCLASS:C-Anynoncommerclalsinglevehicl withaGVWRof less tnan26001bsA VerifyEligibility\nvaicletowingavahiolewhichhasacombinedGVWRoflessthan26001hsoperated\nbgadriver t8yrsorolder.\nENDORSEMENTS:NONE\nRESTRICTIONS:NONE\n1956NOV09- 1049881912 DoD ID Number Beneits Number Effective Date\n001833733-00 2021OCT12\n★\n0180100305839755\nCVN1993 PropertyofU.s.Government DDUSID210001108",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "JoYa_ParentID_Front_Back_a0a613b90785_p1_c0",
+      "document_id": "JoYa_ParentID_Front_Back_a0a613b90785",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "NOI TRUSA DRIVERLICENSE Aflliton Expires INDEF\nCAROLINA Retired\n4DLN000027084290 aClass C RICA AT\n1YATES Pay Grade Rank MWR,Commissary Authorized Patronage CES-U\n2CYNTHIA DANETTE E8 MSG Unlimited Exchange RicA\n268CRYSTAL SPRINGDR\nSANFRD,NC273326603 Agency/Department\nArmy\n3Date of birth NSex 18Eyes\n11/09/1956 BRO RME\n16 Height\n5'-02\" BRO YATES,\n9aEnd 12Restr NONE CYNTHIA DANETTE VICE\nNONE ETERA\nNOW 4alssDUP 4hExp UNIFORME UNIT\n5DD0041508536 07/16/2025 11/09/2027",
+      "char_count": 465,
+      "token_count": 156,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_ParentID_Front_Back.pdf",
+        "total_pages": 2,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 1,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_ParentID_Front_Back_a0a613b90785_p2_c1",
+      "document_id": "JoYa_ParentID_Front_Back_a0a613b90785",
+      "page_number": 2,
+      "chunk_index": 1,
+      "text": "04E25262AB6C8000006511\nMedical\nCLASS:C-Anynoncommerclalsinglevehicl withaGVWRof less tnan26001bsA VerifyEligibility\nvaicletowingavahiolewhichhasacombinedGVWRoflessthan26001hsoperated\nbgadriver t8yrsorolder.\nENDORSEMENTS:NONE\nRESTRICTIONS:NONE\n1956NOV09- 1049881912 DoD ID Number Beneits Number Effective Date\n001833733-00 2021OCT12\n★\n0180100305839755\nCVN1993 PropertyofU.s.Government DDUSID210001108",
+      "char_count": 399,
+      "token_count": 148,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_ParentID_Front_Back.pdf",
+        "total_pages": 2,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 2,
+        "section_title": ""
+      }
+    }
+  ]
+}

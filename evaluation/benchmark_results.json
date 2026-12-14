@@ -1,0 +1,60 @@
+{
+  "embedding_backends": {
+    "pytorch_t4": {
+      "dim": 384,
+      "batch_16_ms": 61.21,
+      "avg_query_ms": 5.47
+    },
+    "onnx_t4": {
+      "dim": 384,
+      "batch_16_ms": 60.9,
+      "avg_query_ms": 3.38
+    },
+    "onnx_t8": {
+      "dim": 384,
+      "batch_16_ms": 63.4,
+      "avg_query_ms": 4.59
+    },
+    "onnx_int8_t4": {
+      "dim": 384,
+      "batch_16_ms": 40.29,
+      "avg_query_ms": 2.17
+    },
+    "onnx_int8_t8": {
+      "dim": 384,
+      "batch_16_ms": 103.77,
+      "avg_query_ms": 2.37
+    }
+  },
+  "reranker": {
+    "model": "cross-encoder/ms-marco-MiniLM-L2-v2",
+    "backend": "onnx",
+    "reranking_ms": 9.25,
+    "total_retrieval_ms": 14.57,
+    "top_hit": "ice_creams.pdf"
+  },
+  "end_to_end_ollama": {
+    "model": "qwen3.5:4b-q4_K_M",
+    "answer": "The **Roasted Sicilian Pistachio Gelato** is rated as the best ice cream overall with a score of **9.8/10**. It was also voted the #1 best ice cream during the tasting [S1].",
+    "citation_valid": true,
+    "cited_ids": [
+      "S1"
+    ],
+    "metrics": {
+      "embedding_ms": 4.301198000121076,
+      "semantic_search_ms": 3.7737460002063017,
+      "keyword_search_ms": 0.2132650001840375,
+      "fusion_ms": 0.04260600007910398,
+      "reranking_ms": 9.970400000383961,
+      "context_building_ms": 1.11,
+      "model_load_ms": 5800.25,
+      "prompt_eval_ms": 13682.07,
+      "time_to_first_token_ms": 19567.493259999992,
+      "generation_ms": 7464.94,
+      "tokens_per_second": 6.7,
+      "total_ms": 27052.26,
+      "ram_rss_mb": 934.74
+    }
+  },
+  "ram_rss_mb": 934.74
+}

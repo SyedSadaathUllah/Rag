@@ -1,0 +1,123 @@
+{
+  "document_id": "JoYa_InsCard_Front_Back_712080555e97",
+  "file_path": "/home/syed/Desktop/Rag model/RAG/data/pdfs/JoYa_InsCard_Front_Back.pdf",
+  "file_name": "JoYa_InsCard_Front_Back.pdf",
+  "total_pages": 2,
+  "ocr_pages": [
+    1,
+    2
+  ],
+  "extraction_method": "pymupdf+ocr",
+  "metadata": {
+    "file_name": "JoYa_InsCard_Front_Back.pdf",
+    "total_pages": 2,
+    "format": "PDF 1.4",
+    "producer": "Skia/PDF m154"
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "HeulthyBlue\nCaneTogether\nONebcacTa\nMember Name Jonah ZYates Primary Care Provider (PCP):\nMedicaidID#956734159L KIDZCAREPEDIATRICSPC\nMemberID#HBL732405214 Telephone #:910-423-7337\nAddress:5617 RAMSEY ST\nFAYETTEVILLENC283111423\nEffective Date:12/01/2025 RXBIN:020107\nDate of Birth:02/04/2022 RXPCN:NC\nRXGRP:8473",
+      "char_count": 309,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "HeulthyBlue\nCaneTogether\nONebcacTa\nMember Name Jonah ZYates Primary Care Provider (PCP):\nMedicaidID#956734159L KIDZCAREPEDIATRICSPC\nMemberID#HBL732405214 Telephone #:910-423-7337\nAddress:5617 RAMSEY ST\nFAYETTEVILLENC283111423\nEffective Date:12/01/2025 RXBIN:020107\nDate of Birth:02/04/2022 RXPCN:NC\nRXGRP:8473",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 2,
+      "text": "heatrblene.com\nMember Serviees.\nTrelina PRenmacyMember Services: Provder Saniees: 833-777-3703 8696222-609\nHeloifor Ehuamacists, CC8\nMembens:Pleaaecamythig cadataltmes Showtl 24Y7 Behavoral Healt Crsis: 24Y7 Nurseuine: 893-679-4900\n889597-3985\nTransporation. TTYS 711\nAflad:eveceta taetacoutedentodo emeryancy toom. 838-918-1260 855-397-3615\nmomentaMetralaanlesderecbreledado Uaeofcardyaryronthran memberstraud yoususpectaidoctor.cinic\nuna emaroonca llame al911 o vayaata salade detaatud(exceptoenemergentas), Sibens hosptal homehealtfisenee ananyotier kndof meicrvicmnngMdaldaud\nProvRans/hospAHorpreapproval/Biing emergercas mas carcena. repotteoll910882320\nadsonsniyMeaithyBlueCareTogether infomanon.cbi833777-3698Foremergency 1965hyicreekBhd DunamNe27707 Blue CrossNeHHeathyBiteiCaeeTogether\nNG Providzssubmfemedcactalms to: Wthin24hours enertentmert Seemenberhandbookforcovaredebenefits andsercas.thesemaybe lmitedqnsde\nofNorarolina.\nP.Box61010 HeatyBoCarToetecRuMadadplanird\nVinBeachVA.234661010 Provdrs outida NC submif demito the local CrcaUrdpTersdoNothCarolratnnspwdent\nBlue Plan... OsnOMans\nNG0310/25",
+      "char_count": 1110,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "heatrblene.com\nMember Serviees.\nTrelina PRenmacyMember Services: Provder Saniees: 833-777-3703 8696222-609\nHeloifor Ehuamacists, CC8\nMembens:Pleaaecamythig cadataltmes Showtl 24Y7 Behavoral Healt Crsis: 24Y7 Nurseuine: 893-679-4900\n889597-3985\nTransporation. TTYS 711\nAflad:eveceta taetacoutedentodo emeryancy toom. 838-918-1260 855-397-3615\nmomentaMetralaanlesderecbreledado Uaeofcardyaryronthran memberstraud yoususpectaidoctor.cinic\nuna emaroonca llame al911 o vayaata salade detaatud(exceptoenemergentas), Sibens hosptal homehealtfisenee ananyotier kndof meicrvicmnngMdaldaud\nProvRans/hospAHorpreapproval/Biing emergercas mas carcena. repotteoll910882320\nadsonsniyMeaithyBlueCareTogether infomanon.cbi833777-3698Foremergency 1965hyicreekBhd DunamNe27707 Blue CrossNeHHeathyBiteiCaeeTogether\nNG Providzssubmfemedcactalms to: Wthin24hours enertentmert Seemenberhandbookforcovaredebenefits andsercas.thesemaybe lmitedqnsde\nofNorarolina.\nP.Box61010 HeatyBoCarToetecRuMadadplanird\nVinBeachVA.234661010 Provdrs outida NC submif demito the local CrcaUrdpTersdoNothCarolratnnspwdent\nBlue Plan... OsnOMans\nNG0310/25",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "JoYa_InsCard_Front_Back_712080555e97_p1_c0",
+      "document_id": "JoYa_InsCard_Front_Back_712080555e97",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "HeulthyBlue\nCaneTogether\nONebcacTa\nMember Name Jonah ZYates Primary Care Provider (PCP):\nMedicaidID#956734159L KIDZCAREPEDIATRICSPC\nMemberID#HBL732405214 Telephone #:910-423-7337\nAddress:5617 RAMSEY ST\nFAYETTEVILLENC283111423\nEffective Date:12/01/2025 RXBIN:020107\nDate of Birth:02/04/2022 RXPCN:NC\nRXGRP:8473",
+      "char_count": 309,
+      "token_count": 122,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_InsCard_Front_Back.pdf",
+        "total_pages": 2,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 1,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_InsCard_Front_Back_712080555e97_p2_c1",
+      "document_id": "JoYa_InsCard_Front_Back_712080555e97",
+      "page_number": 2,
+      "chunk_index": 1,
+      "text": "heatrblene.com\nMember Serviees.\nTrelina PRenmacyMember Services: Provder Saniees: 833-777-3703 8696222-609\nHeloifor Ehuamacists, CC8\nMembens:Pleaaecamythig cadataltmes Showtl 24Y7 Behavoral Healt Crsis: 24Y7 Nurseuine: 893-679-4900\n889597-3985\nTransporation. TTYS 711\nAflad:eveceta taetacoutedentodo emeryancy toom. 838-918-1260 855-397-3615\nmomentaMetralaanlesderecbreledado Uaeofcardyaryronthran memberstraud yoususpectaidoctor.cinic",
+      "char_count": 435,
+      "token_count": 175,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_InsCard_Front_Back.pdf",
+        "total_pages": 2,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 2,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_InsCard_Front_Back_712080555e97_p2_c2",
+      "document_id": "JoYa_InsCard_Front_Back_712080555e97",
+      "page_number": 2,
+      "chunk_index": 2,
+      "text": "momentaMetralaanlesderecbreledado Uaeofcardyaryronthran memberstraud yoususpectaidoctor.cinic\nuna emaroonca llame al911 o vayaata salade detaatud(exceptoenemergentas), Sibens hosptal homehealtfisenee ananyotier kndof meicrvicmnngMdaldaud\nProvRans/hospAHorpreapproval/Biing emergercas mas carcena. repotteoll910882320\nadsonsniyMeaithyBlueCareTogether infomanon.cbi833777-3698Foremergency 1965hyicreekBhd DunamNe27707 Blue CrossNeHHeathyBiteiCaeeTogether",
+      "char_count": 452,
+      "token_count": 175,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_InsCard_Front_Back.pdf",
+        "total_pages": 2,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 2,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_InsCard_Front_Back_712080555e97_p2_c3",
+      "document_id": "JoYa_InsCard_Front_Back_712080555e97",
+      "page_number": 2,
+      "chunk_index": 3,
+      "text": "adsonsniyMeaithyBlueCareTogether infomanon.cbi833777-3698Foremergency 1965hyicreekBhd DunamNe27707 Blue CrossNeHHeathyBiteiCaeeTogether\nNG Providzssubmfemedcactalms to: Wthin24hours enertentmert Seemenberhandbookforcovaredebenefits andsercas.thesemaybe lmitedqnsde\nofNorarolina.\nP.Box61010 HeatyBoCarToetecRuMadadplanird\nVinBeachVA.234661010 Provdrs outida NC submif demito the local CrcaUrdpTersdoNothCarolratnnspwdent\nBlue Plan... OsnOMans\nNG0310/25",
+      "char_count": 451,
+      "token_count": 180,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_InsCard_Front_Back.pdf",
+        "total_pages": 2,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 2,
+        "section_title": ""
+      }
+    }
+  ]
+}

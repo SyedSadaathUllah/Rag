@@ -1,0 +1,547 @@
+{
+  "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+  "file_path": "/home/syed/Desktop/Rag model/RAG/data/pdfs/eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+  "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+  "total_pages": 5,
+  "ocr_pages": [],
+  "extraction_method": "pymupdf",
+  "metadata": {
+    "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+    "total_pages": 5,
+    "format": "PDF 1.3",
+    "producer": "jsPDF 4.2.1",
+    "creationDate": "D:20261026213224-00'00'"
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e\nJONAH Z YATES\nActive coverage\nA service with active coverage was found.\nSubscriber\nFirst name Middle name\nJONAH Z\nLast name Gender\nYATES Male\nMember ID Date of birth\nGJN732405214 02/04/2022\nAddress line 1 City\n268 CRYSTAL SPRING DR SANFORD\nState Postal code\nNC 273326603\n\nEligibility & plan\nEligibility Plan dates\n— —\nGroup number Group name\nNCMCD000 NORTH CAROLINA MEDICAID\nPlan network name Plan network number\n— —\n\nPayer\nPayer name Payer ID\nHealthy Blue NC 00602\nTIN\n—\n\nContact\nPhone URL\n8006762583 —\n\nProvider\nProvider organization Payer ID\nAutizumofnc 00602\nNPI\n1710707435\n\nBenefits\nSTC 30 Health Benefit Plan Coverage\nNC MEDICAID CHILD TANF NO COPAY\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage — — Active Not set — —\ncoverage\nBenefit Description — Not Applicable — Not set — • MEMBER BENEFIT PLAN ONLY COVERS\nEMERGENT SERVICES OUTSIDE OF\nPARTICIPATING PROVIDERS IN ANTHEM'S BLUE\nCROSS AND BLUE SHIELD MEDICAID\nNETWORK.\n\nBenefit Description — Not Applicable — Not set — • IF SERVICE RENDERED IS NOT DEEMED\nEMERGENT, SERVICE MAY NOT BE COVERED\n\nSTC 1 Medical Care\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage — Not Applicable Active Not set — —\ncoverage\n\n1 of 5\n\n| First name JONAH | Middle name Z |\n| --- | --- |\n| Last name YATES | Gender Male |\n| Member ID GJN732405214 | Date of birth 02/04/2022 |\n| Address line 1 268 CRYSTAL SPRING DR | City SANFORD |\n| State NC | Postal code 273326603 |\n| Eligibility & plan | |\n| Eligibility | Plan dates |\n| — | — |\n| Group number NCMCD000 | Group name NORTH CAROLINA MEDICAID |\n| Plan network name | Plan network number |\n| — | — |\n| Payer | |\n| Payer name Healthy Blue NC | Payer ID 00602 |\n\n| TIN | |\n| --- | --- |\n| — | |\n| Contact | |\n| Phone | URL |\n| 8006762583 | — |\n| Provider | |\n| Provider organization Autizumofnc | Payer ID 00602 |\n| NPI 1710707435 | |\n\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Benefit Description Benefit Description | — — — Not Applicable — Not Applicable | Active coverage — — | Not set Not set Not set | — — — | — • MEMBER BENEFIT PLAN ONLY COVERS EMERGENT SERVICES OUTSIDE OF PARTICIPATING PROVIDERS IN ANTHEM'S BLUE CROSS AND BLUE SHIELD MEDICAID NETWORK. • IF SERVICE RENDERED IS NOT DEEMED EMERGENT, SERVICE MAY NOT BE COVERED |\n\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage | — Not Applicable | Active | Not set | — | — |\n| | | coverage | | | |",
+      "char_count": 2672,
+      "has_images": false,
+      "needs_ocr": false,
+      "raw_text": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e\nJONAH Z YATES\nActive coverage\nA service with active coverage was found.\nSubscriber\nFirst name                                                      Middle name\nJONAH                                              Z\nLast name                                                Gender\nYATES                                                    Male\nMember ID                                                  Date of birth\nGJN732405214                                                 02/04/2022\nAddress line 1                                                          City\n268 CRYSTAL SPRING DR                           SANFORD\nState                                                               Postal code\nNC                                                      273326603\n\nEligibility & plan\nEligibility                                                       Plan dates\n—                              —\nGroup number                                             Group name\nNCMCD000                                    NORTH CAROLINA MEDICAID\nPlan network name                                             Plan network number\n—                              —\n\nPayer\nPayer name                                                  Payer ID\nHealthy Blue NC                                           00602\nTIN\n—\n\nContact\nPhone                                           URL\n8006762583                          —\n\nProvider\nProvider organization                                          Payer ID\nAutizumofnc                                              00602\nNPI\n1710707435\n\nBenefits\nSTC 30 Health Benefit Plan Coverage\nNC MEDICAID CHILD TANF NO COPAY\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage   —      —                Active         Not set        —      —\n                                                   coverage\n Benefit Description  —            Not Applicable  —            Not set        —                  • MEMBER BENEFIT PLAN ONLY COVERS\n                                                                          EMERGENT SERVICES OUTSIDE OF\n                                                                                         PARTICIPATING PROVIDERS IN ANTHEM'S BLUE\n                                                                          CROSS AND BLUE SHIELD MEDICAID\n                                                                              NETWORK.\n\n Benefit Description  —            Not Applicable  —            Not set        —                  • IF SERVICE RENDERED IS NOT DEEMED\n                                                                               EMERGENT, SERVICE MAY NOT BE COVERED\n\nSTC 1 Medical Care\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage   —            Not Applicable    Active         Not set        —      —\n                                                   coverage\n\n\n                                                          1 of 5",
+      "tables_markdown": [
+        "| First name JONAH | Middle name Z |\n| --- | --- |\n| Last name YATES | Gender Male |\n| Member ID GJN732405214 | Date of birth 02/04/2022 |\n| Address line 1 268 CRYSTAL SPRING DR | City SANFORD |\n| State NC | Postal code 273326603 |\n| Eligibility & plan |  |\n| Eligibility | Plan dates |\n| — | — |\n| Group number NCMCD000 | Group name NORTH CAROLINA MEDICAID |\n| Plan network name | Plan network number |\n| — | — |\n| Payer |  |\n| Payer name Healthy Blue NC | Payer ID 00602 |",
+        "| TIN |  |\n| --- | --- |\n| — |  |\n| Contact |  |\n| Phone | URL |\n| 8006762583 | — |\n| Provider |  |\n| Provider organization Autizumofnc | Payer ID 00602 |\n| NPI 1710707435 |  |",
+        "| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Benefit Description Benefit Description | — — — Not Applicable — Not Applicable | Active coverage — — | Not set Not set Not set | — — — | — • MEMBER BENEFIT PLAN ONLY COVERS EMERGENT SERVICES OUTSIDE OF PARTICIPATING PROVIDERS IN ANTHEM'S BLUE CROSS AND BLUE SHIELD MEDICAID NETWORK. • IF SERVICE RENDERED IS NOT DEEMED EMERGENT, SERVICE MAY NOT BE COVERED |",
+        "| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage | — Not Applicable | Active | Not set | — | — |\n|  |  | coverage |  |  |  |"
+      ],
+      "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 2,
+      "text": "STC 33 Chiropractic\nType Coverage level Network Coverage Benefit Prior auth Messages\nNon-Covered — Not Applicable — 11 age, high value — —\nCo-Payment Individual Yes — $0.00 per visit — • SPINAL MANIPULATION\nCo-Payment Individual No — $0.00 per visit Required • SPINAL MANIPULATION\n\nSTC 47 Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Yes — $0.00 per visit Not required 19 Off Campus - Outpatient Hospital; 19 Off Campus\n- Outpatient Hospital\nCo-Payment Individual Yes — $0.00 per visit Not required 22 On Campus-Outpatient Hospital; 22 On\nCampus-Outpatient Hospital\nCo-Payment Individual No — $0.00 per visit Required 19 Off Campus - Outpatient Hospital; 19 Off Campus\n- Outpatient Hospital\nCo-Payment Individual No — $0.00 per visit Required 22 On Campus-Outpatient Hospital; 22 On\nCampus-Outpatient Hospital\nCo-Payment Individual Not Applicable — $0.00 per day Required 21 Inpatient Hospital; 21 Inpatient Hospital\n\nSTC 48 Hospital - Inpatient\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per day Required —\n\nSTC 50 Hospital - Outpatient\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Yes — $0.00 per visit Not required —\nCo-Payment Individual No — $0.00 per visit Required —\n\nSTC 86 Emergency Services\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —\n\nSTC 98 Professional (Physician) Visit - Office\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —\nActive Coverage Individual Not Applicable Active Not set — • SPECIALIST\ncoverage\nCo-Payment Individual Yes — $0.00 per visit — • SPECIALIST\nCo-Payment Individual No — $0.00 per visit Required • SPECIALIST\n\nSTC MH Mental Health\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage — Not Applicable Active Not set — —\ncoverage\nContact Following — Not Applicable — Not set — 55 Residential Substance Abuse Treatment Facility;\nEntity for Eligibility or 55 Residential Substance Abuse Treatment Facility\nBenefit Information\n\nContact Following — Not Applicable — Not set — 56 Psychiatric Residential Treatment Center; 56\nEntity for Eligibility or Psychiatric Residential Treatment Center\nBenefit Information\n\n2 of 5\n\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- |\n| Non-Covered — Not Applicable Co-Payment Individual Yes Co-Payment Individual No | — — — | 11 age, high value $0.00 per visit $0.00 per visit | — — Required | — • SPINAL MANIPULATION • SPINAL MANIPULATION |\n| STC 47 Hospital | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual Yes Co-Payment Individual No Co-Payment Individual No Co-Payment Individual Not Applicable | Active coverage — — — — — | Not set $0.00 per visit $0.00 per visit $0.00 per visit $0.00 per visit $0.00 per day | — Not required Not required Required Required Required | — 19 Off Campus - Outpatient Hospital; 19 Off Campus - Outpatient Hospital 22 On Campus-Outpatient Hospital; 22 On Campus-Outpatient Hospital 19 Off Campus - Outpatient Hospital; 19 Off Campus - Outpatient Hospital 22 On Campus-Outpatient Hospital; 22 On Campus-Outpatient Hospital 21 Inpatient Hospital; 21 Inpatient Hospital |\n| STC 48 Hospital - Inpatient | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable | Active coverage — | Not set $0.00 per day | — Required | — — |\n| STC 50 Hospital - Outpatient | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — — | Not set $0.00 per visit $0.00 per visit | — Not required Required | — — — |\n| STC 86 Emergency Services | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 98 Professional (Physician) Visit - Office | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — Active coverage — — | Not set $0.00 per visit Not set $0.00 per visit $0.00 per visit | — — — — Required | — — • SPECIALIST • SPECIALIST • SPECIALIST |\n| STC MH Mental Health | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage — Not Applicable Contact Following — Not Applicable Entity for Eligibility or Benefit Information Contact Following — Not Applicable Entity for Eligibility or Benefit Information | Active coverage — — | Not set Not set Not set | — — — | — 55 Residential Substance Abuse Treatment Facility; 55 Residential Substance Abuse Treatment Facility 56 Psychiatric Residential Treatment Center; 56 Psychiatric Residential Treatment Center |",
+      "char_count": 5727,
+      "has_images": false,
+      "needs_ocr": false,
+      "raw_text": "STC 33 Chiropractic\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Non-Covered    —            Not Applicable  —            11 age, high value   —      —\n Co-Payment           Individual      Yes       —             $0.00 per visit     —                  • SPINAL MANIPULATION\n Co-Payment           Individual     No       —             $0.00 per visit          Required          • SPINAL MANIPULATION\n\nSTC 47 Hospital\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Yes       —             $0.00 per visit         Not required   19 Off Campus - Outpatient Hospital; 19 Off Campus\n                                                                                                                                                             - Outpatient Hospital\n Co-Payment           Individual      Yes       —             $0.00 per visit         Not required   22 On Campus-Outpatient Hospital; 22 On\n                                                                                                       Campus-Outpatient Hospital\n Co-Payment           Individual     No       —             $0.00 per visit          Required      19 Off Campus - Outpatient Hospital; 19 Off Campus\n                                                                                                                                                             - Outpatient Hospital\n Co-Payment           Individual     No       —             $0.00 per visit          Required      22 On Campus-Outpatient Hospital; 22 On\n                                                                                                       Campus-Outpatient Hospital\n Co-Payment           Individual      Not Applicable  —             $0.00 per day          Required      21 Inpatient Hospital; 21 Inpatient Hospital\n\nSTC 48 Hospital - Inpatient\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Not Applicable  —             $0.00 per day          Required   —\n\nSTC 50 Hospital - Outpatient\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Yes       —             $0.00 per visit         Not required  —\n Co-Payment           Individual     No       —             $0.00 per visit          Required   —\n\nSTC 86 Emergency Services\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Not Applicable  —             $0.00 per visit     —      —\n\nSTC 98 Professional (Physician) Visit - Office\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Not Applicable  —             $0.00 per visit     —      —\n Active Coverage       Individual      Not Applicable    Active         Not set        —                  • SPECIALIST\n                                                   coverage\n Co-Payment           Individual      Yes       —             $0.00 per visit     —                  • SPECIALIST\n Co-Payment           Individual     No       —             $0.00 per visit          Required          • SPECIALIST\n\nSTC MH Mental Health\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage   —            Not Applicable    Active         Not set        —      —\n                                                   coverage\n Contact Following  —            Not Applicable  —            Not set        —            55 Residential Substance Abuse Treatment Facility;\n Entity for Eligibility or                                                                             55 Residential Substance Abuse Treatment Facility\n Benefit Information\n\n Contact Following  —            Not Applicable  —            Not set        —            56 Psychiatric Residential Treatment Center; 56\n Entity for Eligibility or                                                                                                 Psychiatric Residential Treatment Center\n Benefit Information\n\n\n\n\n\n                                                          2 of 5",
+      "tables_markdown": [
+        "| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- |\n| Non-Covered — Not Applicable Co-Payment Individual Yes Co-Payment Individual No | — — — | 11 age, high value $0.00 per visit $0.00 per visit | — — Required | — • SPINAL MANIPULATION • SPINAL MANIPULATION |\n| STC 47 Hospital |  |  |  |  |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual Yes Co-Payment Individual No Co-Payment Individual No Co-Payment Individual Not Applicable | Active coverage — — — — — | Not set $0.00 per visit $0.00 per visit $0.00 per visit $0.00 per visit $0.00 per day | — Not required Not required Required Required Required | — 19 Off Campus - Outpatient Hospital; 19 Off Campus - Outpatient Hospital 22 On Campus-Outpatient Hospital; 22 On Campus-Outpatient Hospital 19 Off Campus - Outpatient Hospital; 19 Off Campus - Outpatient Hospital 22 On Campus-Outpatient Hospital; 22 On Campus-Outpatient Hospital 21 Inpatient Hospital; 21 Inpatient Hospital |\n| STC 48 Hospital - Inpatient |  |  |  |  |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable | Active coverage — | Not set $0.00 per day | — Required | — — |\n| STC 50 Hospital - Outpatient |  |  |  |  |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — — | Not set $0.00 per visit $0.00 per visit | — Not required Required | — — — |\n| STC 86 Emergency Services |  |  |  |  |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 98 Professional (Physician) Visit - Office |  |  |  |  |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — Active coverage — — | Not set $0.00 per visit Not set $0.00 per visit $0.00 per visit | — — — — Required | — — • SPECIALIST • SPECIALIST • SPECIALIST |\n| STC MH Mental Health |  |  |  |  |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage — Not Applicable Contact Following — Not Applicable Entity for Eligibility or Benefit Information Contact Following — Not Applicable Entity for Eligibility or Benefit Information | Active coverage — — | Not set Not set Not set | — — — | — 55 Residential Substance Abuse Treatment Facility; 55 Residential Substance Abuse Treatment Facility 56 Psychiatric Residential Treatment Center; 56 Psychiatric Residential Treatment Center |"
+      ],
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 3,
+      "text": "STC AL Vision (Optometry)\nType Coverage level Network Coverage Benefit Prior auth Messages\nContact Following — Not Applicable — Not set — —\nEntity for Eligibility or\nBenefit Information\n\nSTC UC Urgent Care\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Yes — $0.00 per day — —\nCo-Payment Individual No — $0.00 per day Not required —\n\nSTC 35 Dental Care\nType Coverage level Network Coverage Benefit Prior auth Messages\nContact Following — Not Applicable — Not set — —\nEntity for Eligibility or\nBenefit Information\n\nSTC 51 Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —\n\nSTC 52 Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —\n\nSTC 88 Pharmacy\nType Coverage level Network Coverage Benefit Prior auth Messages\nContact Following — Not Applicable — Not set — —\nEntity for Eligibility or\nBenefit Information\n\nSTC BZ Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Yes — $0.00 per day — —\nCo-Payment Individual No — $0.00 per day Required —\n\nSTC general general\nType Coverage level Network Coverage Benefit Prior auth Messages\nPrimary Care — — — Not set — —\nProvider\nBenefit Disclaimer — — — Not set — • UNLESS OTHERWISE REQUIRED BY STATE\nLAW, THIS NOTICE IS NOT A GUARANTEE OF\nPAYMENT. BENEFITS ARE SUBJECT TO ALL\nCONTRACT LIMITS AND THE MEMBER'S STATUS\nON THE DATE OF SERVICE. ACCUMULATED\nAMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE\nAS ADDITIONAL CLAIMS ARE PROCESSED.\n\nRequest\nSubscriber first Last\nJONAH YATES\nDate of birth Member ID\n02/04/2022 GJN732405214\nProvider name NPI\nAutizumofnc 1710707435\n\n3 of 5\n\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- |\n| Contact Following — Not Applicable Entity for Eligibility or Benefit Information | — | Not set | — | — |\n| STC UC Urgent Care | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — — | Not set $0.00 per day $0.00 per day | — — Not required | — — — |\n| STC 35 Dental Care | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Contact Following — Not Applicable Entity for Eligibility or Benefit Information | — | Not set | — | — |\n\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Co-Payment | Individual Not Applicable Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 52 Hospital | | | | | |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Co-Payment | Individual Not Applicable Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 88 Pharmacy | | | | | |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Contact Following Entity for Eligibility or Benefit Information | — Not Applicable | — | Not set | — | — |\n\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Co-Payment Co-Payment | Individual Not Applicable Individual Yes Individual No | Active coverage — — | Not set $0.00 per day $0.00 per day | — — Required | — — — |\n| STC general general | | | | | |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Primary Care Provider Benefit Disclaimer | — — — — | — — | Not set Not set | — — | — • UNLESS OTHERWISE REQUIRED BY STATE LAW, THIS NOTICE IS NOT A GUARANTEE OF PAYMENT. BENEFITS ARE SUBJECT TO ALL CONTRACT LIMITS AND THE MEMBER'S STATUS ON THE DATE OF SERVICE. ACCUMULATED AMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE AS ADDITIONAL CLAIMS ARE PROCESSED. |",
+      "char_count": 4255,
+      "has_images": false,
+      "needs_ocr": false,
+      "raw_text": "STC AL Vision (Optometry)\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Contact Following  —            Not Applicable  —            Not set        —      —\n Entity for Eligibility or\n Benefit Information\n\nSTC UC Urgent Care\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Yes       —             $0.00 per day     —      —\n Co-Payment           Individual     No       —             $0.00 per day          Not required  —\n\nSTC 35 Dental Care\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Contact Following  —            Not Applicable  —            Not set        —      —\n Entity for Eligibility or\n Benefit Information\n\nSTC 51 Hospital\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Not Applicable  —             $0.00 per visit     —      —\n\nSTC 52 Hospital\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Not Applicable  —             $0.00 per visit     —      —\n\nSTC 88 Pharmacy\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Contact Following  —            Not Applicable  —            Not set        —      —\n Entity for Eligibility or\n Benefit Information\n\nSTC BZ Hospital\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Active Coverage       Individual      Not Applicable    Active         Not set        —      —\n                                                   coverage\n Co-Payment           Individual      Yes       —             $0.00 per day     —      —\n Co-Payment           Individual     No       —             $0.00 per day          Required   —\n\nSTC general general\nType              Coverage level Network        Coverage      Benefit                 Prior auth     Messages\n Primary Care    —      —       —            Not set        —      —\n Provider\n Benefit Disclaimer  —      —       —            Not set        —                  • UNLESS OTHERWISE REQUIRED BY STATE\n                                                                                      LAW, THIS NOTICE IS NOT A GUARANTEE OF\n                                                                                  PAYMENT. BENEFITS ARE SUBJECT TO ALL\n                                                                           CONTRACT LIMITS AND THE MEMBER'S STATUS\n                                                                      ON THE DATE OF SERVICE. ACCUMULATED\n                                                                         AMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE\n                                                                              AS ADDITIONAL CLAIMS ARE PROCESSED.\n\nRequest\nSubscriber first                                                    Last\nJONAH                                           YATES\nDate of birth                                          Member ID\n02/04/2022                                             GJN732405214\nProvider name                                             NPI\nAutizumofnc                                              1710707435\n\n\n                                                          3 of 5",
+      "tables_markdown": [
+        "| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- |\n| Contact Following — Not Applicable Entity for Eligibility or Benefit Information | — | Not set | — | — |\n| STC UC Urgent Care |  |  |  |  |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — — | Not set $0.00 per day $0.00 per day | — — Not required | — — — |\n| STC 35 Dental Care |  |  |  |  |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Contact Following — Not Applicable Entity for Eligibility or Benefit Information | — | Not set | — | — |",
+        "| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Co-Payment | Individual Not Applicable Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 52 Hospital |  |  |  |  |  |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Co-Payment | Individual Not Applicable Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 88 Pharmacy |  |  |  |  |  |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Contact Following Entity for Eligibility or Benefit Information | — Not Applicable | — | Not set | — | — |",
+        "| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Co-Payment Co-Payment | Individual Not Applicable Individual Yes Individual No | Active coverage — — | Not set $0.00 per day $0.00 per day | — — Required | — — — |\n| STC general general |  |  |  |  |  |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Primary Care Provider Benefit Disclaimer | — — — — | — — | Not set Not set | — — | — • UNLESS OTHERWISE REQUIRED BY STATE LAW, THIS NOTICE IS NOT A GUARANTEE OF PAYMENT. BENEFITS ARE SUBJECT TO ALL CONTRACT LIMITS AND THE MEMBER'S STATUS ON THE DATE OF SERVICE. ACCUMULATED AMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE AS ADDITIONAL CLAIMS ARE PROCESSED. |"
+      ],
+      "section_title": "STC AL Vision (Optometry)",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 4,
+      "text": "Encounter payer ID Service type codes\n00602 30: Health Benefit Plan Coverage\n\nMeta\nSubmitter transaction ID Control number\n01M5X21HEPNW92M39Y6091E2VE 655338272\n\nAutizumofnc — eligibility verification record. Not a guarantee of payment.\n4 of 5",
+      "char_count": 242,
+      "has_images": false,
+      "needs_ocr": false,
+      "raw_text": "Encounter payer ID                                                Service type codes\n00602                                                              30: Health Benefit Plan Coverage\n\nMeta\nSubmitter transaction ID                                             Control number\n01M5X21HEPNW92M39Y6091E2VE                           655338272\n\n\n\n\n\nAutizumofnc — eligibility verification record. Not a guarantee of payment.\n                                                          4 of 5",
+      "tables_markdown": [],
+      "section_title": "Encounter payer ID                                                Service type codes",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 5,
+      "text": "Benefits explanation (summary for staff)\nThe payer, Healthy Blue NC, reports the member has active coverage under the NC MEDICAID CHILD TANF NO COPAY plan, also\ndescribed as NC MCAID TANF - CATEGORICALLY NEEDY CHILD. The group number is NCMCD000 for NORTH CAROLINA\nMEDICAID. The reported plan dates are from October 1, 2026, to October 31, 2026. General health benefit plan coverage states that\nservices are only covered for emergent care outside of Anthem's Blue Cross and Blue Shield Medicaid network; if a service is not\ndeemed emergent, it may not be covered.\n\nFor most covered services, including Medical Care, Mental Health, Hospital, Emergency Services, and Professional (Physician) Visits,\nthere is active coverage. Co-payments are reported as $0 per visit for both in-network and out-of-network chiropractic spinal\nmanipulation, with authorization noted for out-of-network. For hospital services, co-payments are $0 per visit or per day for both\nin-network and out-of-network, with authorization noted for some services when out-of-network. A $0 co-payment per visit is reported\nfor emergency services and professional (physician) office visits, including specialist visits, with authorization noted for out-of-network\nspecialist visits. Well visits and urgent care also show a $0 co-payment per day for in-network, and for out-of-network with\nauthorization.\n\nThe member has active coverage for Mental Health benefits. For specific Mental Health services like Residential Substance Abuse\nTreatment Facilities and Psychiatric Residential Treatment Centers, staff are directed to contact the North Carolina Department of\nHealth and Human Services at 800-723-4337 for eligibility or benefit information. Dental care benefits should also be verified by\ncontacting the North Carolina Department of Health and Human Services. Pharmacy benefits require contacting CARELONRX at\n844-594-5084. Vision benefits require contacting EYEMED at 800-521-3605. The primary care provider is KIDZCARE PEDIATRICS\nPC, active from January 1, 2026, with an NPI of 1861627226.\n\nThe payer includes a disclaimer stating that this notice is not a guarantee of payment. Benefits are subject to all contract limits and the\nmember's status on the date of service, and accumulated amounts such as deductibles may change as additional claims are\nprocessed.\n\n5 of 5",
+      "char_count": 2340,
+      "has_images": false,
+      "needs_ocr": false,
+      "raw_text": "Benefits explanation (summary for staff)\nThe payer, Healthy Blue NC, reports the member has active coverage under the NC MEDICAID CHILD TANF NO COPAY plan, also\ndescribed as NC MCAID TANF - CATEGORICALLY NEEDY CHILD. The group number is NCMCD000 for NORTH CAROLINA\nMEDICAID. The reported plan dates are from October 1, 2026, to October 31, 2026. General health benefit plan coverage states that\nservices are only covered for emergent care outside of Anthem's Blue Cross and Blue Shield Medicaid network; if a service is not\ndeemed emergent, it may not be covered.\n\nFor most covered services, including Medical Care, Mental Health, Hospital, Emergency Services, and Professional (Physician) Visits,\nthere is active coverage. Co-payments are reported as $0 per visit for both in-network and out-of-network chiropractic spinal\nmanipulation, with authorization noted for out-of-network. For hospital services, co-payments are $0 per visit or per day for both\nin-network and out-of-network, with authorization noted for some services when out-of-network. A $0 co-payment per visit is reported\nfor emergency services and professional (physician) office visits, including specialist visits, with authorization noted for out-of-network\nspecialist visits. Well visits and urgent care also show a $0 co-payment per day for in-network, and for out-of-network with\nauthorization.\n\nThe member has active coverage for Mental Health benefits. For specific Mental Health services like Residential Substance Abuse\nTreatment Facilities and Psychiatric Residential Treatment Centers, staff are directed to contact the North Carolina Department of\nHealth and Human Services at 800-723-4337 for eligibility or benefit information. Dental care benefits should also be verified by\ncontacting the North Carolina Department of Health and Human Services. Pharmacy benefits require contacting CARELONRX at\n844-594-5084. Vision benefits require contacting EYEMED at 800-521-3605. The primary care provider is KIDZCARE PEDIATRICS\nPC, active from January 1, 2026, with an NPI of 1861627226.\n\nThe payer includes a disclaimer stating that this notice is not a guarantee of payment. Benefits are subject to all contract limits and the\nmember's status on the date of service, and accumulated amounts such as deductibles may change as additional claims are\nprocessed.\n\n\n\n\n\n                                                          5 of 5",
+      "tables_markdown": [],
+      "section_title": "Benefits explanation (summary for staff)",
+      "extraction_method": "pymupdf"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p1_c0",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e\nJONAH Z YATES\nActive coverage\nA service with active coverage was found.\nSubscriber\nFirst name Middle name\nJONAH Z\nLast name Gender\nYATES Male\nMember ID Date of birth\nGJN732405214 02/04/2022\nAddress line 1 City\n268 CRYSTAL SPRING DR SANFORD\nState Postal code\nNC 273326603\nEligibility & plan\nEligibility Plan dates\n— —\nGroup number Group name\nNCMCD000 NORTH CAROLINA MEDICAID\nPlan network name Plan network number\n— —\nPayer\nPayer name Payer ID\nHealthy Blue NC 00602\nTIN\n—\nContact\nPhone URL\n8006762583 —\nProvider\nProvider organization Payer ID\nAutizumofnc 00602\nNPI\n1710707435",
+      "char_count": 658,
+      "token_count": 188,
+      "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 1,
+        "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p1_c1",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 1,
+      "chunk_index": 1,
+      "text": "Contact\nPhone URL\n8006762583 —\nProvider\nProvider organization Payer ID\nAutizumofnc 00602\nNPI\n1710707435\nBenefits\nSTC 30 Health Benefit Plan Coverage\nNC MEDICAID CHILD TANF NO COPAY\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage — — Active Not set — —\ncoverage\nBenefit Description — Not Applicable — Not set — • MEMBER BENEFIT PLAN ONLY COVERS\nEMERGENT SERVICES OUTSIDE OF\nPARTICIPATING PROVIDERS IN ANTHEM'S BLUE\nCROSS AND BLUE SHIELD MEDICAID\nNETWORK.\nBenefit Description — Not Applicable — Not set — • IF SERVICE RENDERED IS NOT DEEMED\nEMERGENT, SERVICE MAY NOT BE COVERED\nSTC 1 Medical Care\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage — Not Applicable Active Not set — —\ncoverage\n1 of 5\n| First name JONAH | Middle name Z |\n| --- | --- |\n| Last name YATES | Gender Male |\n| Member ID GJN732405214 | Date of birth 02/04/2022 |\n| Address line 1 268 CRYSTAL SPRING DR | City SANFORD |",
+      "char_count": 955,
+      "token_count": 220,
+      "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 1,
+        "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p1_c2",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 1,
+      "chunk_index": 2,
+      "text": "| Member ID GJN732405214 | Date of birth 02/04/2022 |\n| Address line 1 268 CRYSTAL SPRING DR | City SANFORD |\n| State NC | Postal code 273326603 |\n| Eligibility & plan | |\n| Eligibility | Plan dates |\n| — | — |\n| Group number NCMCD000 | Group name NORTH CAROLINA MEDICAID |\n| Plan network name | Plan network number |\n| — | — |\n| Payer | |\n| Payer name Healthy Blue NC | Payer ID 00602 |\n| TIN | |\n| --- | --- |\n| — | |\n| Contact | |\n| Phone | URL |\n| 8006762583 | — |\n| Provider | |\n| Provider organization Autizumofnc | Payer ID 00602 |\n| NPI 1710707435 | |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |",
+      "char_count": 638,
+      "token_count": 199,
+      "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 1,
+        "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p1_c3",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 1,
+      "chunk_index": 3,
+      "text": "| NPI 1710707435 | |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Benefit Description Benefit Description | — — — Not Applicable — Not Applicable | Active coverage — — | Not set Not set Not set | — — — | — • MEMBER BENEFIT PLAN ONLY COVERS EMERGENT SERVICES OUTSIDE OF PARTICIPATING PROVIDERS IN ANTHEM'S BLUE CROSS AND BLUE SHIELD MEDICAID NETWORK. • IF SERVICE RENDERED IS NOT DEEMED EMERGENT, SERVICE MAY NOT BE COVERED |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage | — Not Applicable | Active | Not set | — | — |\n| | | coverage | | | |",
+      "char_count": 720,
+      "token_count": 196,
+      "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 1,
+        "section_title": "Eligibility check / 10/26/2026, 9:32:12 PM / ec_01a17a20-c5d5-739d-ba5a-5557dc333d3e"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p2_c4",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 2,
+      "chunk_index": 4,
+      "text": "STC 33 Chiropractic\nType Coverage level Network Coverage Benefit Prior auth Messages\nNon-Covered — Not Applicable — 11 age, high value — —\nCo-Payment Individual Yes — $0.00 per visit — • SPINAL MANIPULATION\nCo-Payment Individual No — $0.00 per visit Required • SPINAL MANIPULATION",
+      "char_count": 280,
+      "token_count": 63,
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 2,
+        "section_title": "STC 33 Chiropractic"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p2_c5",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 2,
+      "chunk_index": 5,
+      "text": "STC 47 Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Yes — $0.00 per visit Not required 19 Off Campus - Outpatient Hospital; 19 Off Campus\n- Outpatient Hospital\nCo-Payment Individual Yes — $0.00 per visit Not required 22 On Campus-Outpatient Hospital; 22 On\nCampus-Outpatient Hospital\nCo-Payment Individual No — $0.00 per visit Required 19 Off Campus - Outpatient Hospital; 19 Off Campus\n- Outpatient Hospital\nCo-Payment Individual No — $0.00 per visit Required 22 On Campus-Outpatient Hospital; 22 On\nCampus-Outpatient Hospital\nCo-Payment Individual Not Applicable — $0.00 per day Required 21 Inpatient Hospital; 21 Inpatient Hospital\nSTC 48 Hospital - Inpatient\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per day Required —",
+      "char_count": 982,
+      "token_count": 205,
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 2,
+        "section_title": "STC 33 Chiropractic"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p2_c6",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 2,
+      "chunk_index": 6,
+      "text": "STC 48 Hospital - Inpatient\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per day Required —\nSTC 50 Hospital - Outpatient\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Yes — $0.00 per visit Not required —\nCo-Payment Individual No — $0.00 per visit Required —\nSTC 86 Emergency Services\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —",
+      "char_count": 723,
+      "token_count": 141,
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 2,
+        "section_title": "STC 33 Chiropractic"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p2_c7",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 2,
+      "chunk_index": 7,
+      "text": "STC 86 Emergency Services\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —\nSTC 98 Professional (Physician) Visit - Office\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —\nActive Coverage Individual Not Applicable Active Not set — • SPECIALIST\ncoverage\nCo-Payment Individual Yes — $0.00 per visit — • SPECIALIST\nCo-Payment Individual No — $0.00 per visit Required • SPECIALIST\nSTC MH Mental Health\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage — Not Applicable Active Not set — —\ncoverage\nContact Following — Not Applicable — Not set — 55 Residential Substance Abuse Treatment Facility;\nEntity for Eligibility or 55 Residential Substance Abuse Treatment Facility\nBenefit Information\nContact Following — Not Applicable — Not set — 56 Psychiatric Residential Treatment Center; 56\nEntity for Eligibility or Psychiatric Residential Treatment Center\nBenefit Information\n2 of 5",
+      "char_count": 1195,
+      "token_count": 213,
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 2,
+        "section_title": "STC 33 Chiropractic"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p2_c8",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 2,
+      "chunk_index": 8,
+      "text": "Contact Following — Not Applicable — Not set — 56 Psychiatric Residential Treatment Center; 56\nEntity for Eligibility or Psychiatric Residential Treatment Center\nBenefit Information\n2 of 5\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- |\n| Non-Covered — Not Applicable Co-Payment Individual Yes Co-Payment Individual No | — — — | 11 age, high value $0.00 per visit $0.00 per visit | — — Required | — • SPINAL MANIPULATION • SPINAL MANIPULATION |\n| STC 47 Hospital | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |",
+      "char_count": 610,
+      "token_count": 144,
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 2,
+        "section_title": "STC 33 Chiropractic"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p2_c9",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 2,
+      "chunk_index": 9,
+      "text": "| STC 47 Hospital | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual Yes Co-Payment Individual No Co-Payment Individual No Co-Payment Individual Not Applicable | Active coverage — — — — — | Not set $0.00 per visit $0.00 per visit $0.00 per visit $0.00 per visit $0.00 per day | — Not required Not required Required Required Required | — 19 Off Campus - Outpatient Hospital; 19 Off Campus - Outpatient Hospital 22 On Campus-Outpatient Hospital; 22 On Campus-Outpatient Hospital 19 Off Campus - Outpatient Hospital; 19 Off Campus - Outpatient Hospital 22 On Campus-Outpatient Hospital; 22 On Campus-Outpatient Hospital 21 Inpatient Hospital; 21 Inpatient Hospital |\n| STC 48 Hospital - Inpatient | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |",
+      "char_count": 908,
+      "token_count": 209,
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 2,
+        "section_title": "STC 33 Chiropractic"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p2_c10",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 2,
+      "chunk_index": 10,
+      "text": "| STC 48 Hospital - Inpatient | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable | Active coverage — | Not set $0.00 per day | — Required | — — |\n| STC 50 Hospital - Outpatient | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — — | Not set $0.00 per visit $0.00 per visit | — Not required Required | — — — |\n| STC 86 Emergency Services | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 98 Professional (Physician) Visit - Office | | | | |",
+      "char_count": 890,
+      "token_count": 211,
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 2,
+        "section_title": "STC 33 Chiropractic"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p2_c11",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 2,
+      "chunk_index": 11,
+      "text": "| STC 98 Professional (Physician) Visit - Office | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Not Applicable Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — Active coverage — — | Not set $0.00 per visit Not set $0.00 per visit $0.00 per visit | — — — — Required | — — • SPECIALIST • SPECIALIST • SPECIALIST |\n| STC MH Mental Health | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage — Not Applicable Contact Following — Not Applicable Entity for Eligibility or Benefit Information Contact Following — Not Applicable Entity for Eligibility or Benefit Information | Active coverage — — | Not set Not set Not set | — — — | — 55 Residential Substance Abuse Treatment Facility; 55 Residential Substance Abuse Treatment Facility 56 Psychiatric Residential Treatment Center; 56 Psychiatric Residential Treatment Center |",
+      "char_count": 1040,
+      "token_count": 205,
+      "section_title": "STC 33 Chiropractic",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 2,
+        "section_title": "STC 33 Chiropractic"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p3_c12",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 3,
+      "chunk_index": 12,
+      "text": "STC AL Vision (Optometry)\nType Coverage level Network Coverage Benefit Prior auth Messages\nContact Following — Not Applicable — Not set — —\nEntity for Eligibility or\nBenefit Information\nSTC UC Urgent Care\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Yes — $0.00 per day — —\nCo-Payment Individual No — $0.00 per day Not required —\nSTC 35 Dental Care\nType Coverage level Network Coverage Benefit Prior auth Messages\nContact Following — Not Applicable — Not set — —\nEntity for Eligibility or\nBenefit Information\nSTC 51 Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —\nSTC 52 Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —",
+      "char_count": 1040,
+      "token_count": 201,
+      "section_title": "STC AL Vision (Optometry)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 3,
+        "section_title": "STC AL Vision (Optometry)"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p3_c13",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 3,
+      "chunk_index": 13,
+      "text": "STC 52 Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Not Applicable — $0.00 per visit — —\nSTC 88 Pharmacy\nType Coverage level Network Coverage Benefit Prior auth Messages\nContact Following — Not Applicable — Not set — —\nEntity for Eligibility or\nBenefit Information\nSTC BZ Hospital\nType Coverage level Network Coverage Benefit Prior auth Messages\nActive Coverage Individual Not Applicable Active Not set — —\ncoverage\nCo-Payment Individual Yes — $0.00 per day — —\nCo-Payment Individual No — $0.00 per day Required —\nSTC general general\nType Coverage level Network Coverage Benefit Prior auth Messages\nPrimary Care — — — Not set — —\nProvider\nBenefit Disclaimer — — — Not set — • UNLESS OTHERWISE REQUIRED BY STATE\nLAW, THIS NOTICE IS NOT A GUARANTEE OF\nPAYMENT. BENEFITS ARE SUBJECT TO ALL\nCONTRACT LIMITS AND THE MEMBER'S STATUS\nON THE DATE OF SERVICE. ACCUMULATED\nAMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE\nAS ADDITIONAL CLAIMS ARE PROCESSED.",
+      "char_count": 1057,
+      "token_count": 210,
+      "section_title": "STC AL Vision (Optometry)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 3,
+        "section_title": "STC AL Vision (Optometry)"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p3_c14",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 3,
+      "chunk_index": 14,
+      "text": "STC general general\nType Coverage level Network Coverage Benefit Prior auth Messages\nPrimary Care — — — Not set — —\nProvider\nBenefit Disclaimer — — — Not set — • UNLESS OTHERWISE REQUIRED BY STATE\nLAW, THIS NOTICE IS NOT A GUARANTEE OF\nPAYMENT. BENEFITS ARE SUBJECT TO ALL\nCONTRACT LIMITS AND THE MEMBER'S STATUS\nON THE DATE OF SERVICE. ACCUMULATED\nAMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE\nAS ADDITIONAL CLAIMS ARE PROCESSED.\nRequest\nSubscriber first Last\nJONAH YATES\nDate of birth Member ID\n02/04/2022 GJN732405214\nProvider name NPI\nAutizumofnc 1710707435\n3 of 5\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- |\n| Contact Following — Not Applicable Entity for Eligibility or Benefit Information | — | Not set | — | — |\n| STC UC Urgent Care | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |",
+      "char_count": 884,
+      "token_count": 216,
+      "section_title": "STC AL Vision (Optometry)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 3,
+        "section_title": "STC AL Vision (Optometry)"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p3_c15",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 3,
+      "chunk_index": 15,
+      "text": "| STC UC Urgent Care | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Individual Not Applicable Co-Payment Individual Yes Co-Payment Individual No | Active coverage — — | Not set $0.00 per day $0.00 per day | — — Not required | — — — |\n| STC 35 Dental Care | | | | |\n| Type Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Contact Following — Not Applicable Entity for Eligibility or Benefit Information | — | Not set | — | — |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Co-Payment | Individual Not Applicable Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 52 Hospital | | | | | |",
+      "char_count": 796,
+      "token_count": 208,
+      "section_title": "STC AL Vision (Optometry)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 3,
+        "section_title": "STC AL Vision (Optometry)"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p3_c16",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 3,
+      "chunk_index": 16,
+      "text": "| STC 52 Hospital | | | | | |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Active Coverage Co-Payment | Individual Not Applicable Individual Not Applicable | Active coverage — | Not set $0.00 per visit | — — | — — |\n| STC 88 Pharmacy | | | | | |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Contact Following Entity for Eligibility or Benefit Information | — Not Applicable | — | Not set | — | — |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| --- | --- | --- | --- | --- | --- |\n| Active Coverage Co-Payment Co-Payment | Individual Not Applicable Individual Yes Individual No | Active coverage — — | Not set $0.00 per day $0.00 per day | — — Required | — — — |\n| STC general general | | | | | |",
+      "char_count": 802,
+      "token_count": 211,
+      "section_title": "STC AL Vision (Optometry)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 3,
+        "section_title": "STC AL Vision (Optometry)"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p3_c17",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 3,
+      "chunk_index": 17,
+      "text": "| STC general general | | | | | |\n| Type | Coverage level Network | Coverage | Benefit | Prior auth | Messages |\n| Primary Care Provider Benefit Disclaimer | — — — — | — — | Not set Not set | — — | — • UNLESS OTHERWISE REQUIRED BY STATE LAW, THIS NOTICE IS NOT A GUARANTEE OF PAYMENT. BENEFITS ARE SUBJECT TO ALL CONTRACT LIMITS AND THE MEMBER'S STATUS ON THE DATE OF SERVICE. ACCUMULATED AMOUNTS SUCH AS DEDUCTIBLE MAY CHANGE AS ADDITIONAL CLAIMS ARE PROCESSED. |",
+      "char_count": 464,
+      "token_count": 107,
+      "section_title": "STC AL Vision (Optometry)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 3,
+        "section_title": "STC AL Vision (Optometry)"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p4_c18",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 4,
+      "chunk_index": 18,
+      "text": "Encounter payer ID Service type codes\n00602 30: Health Benefit Plan Coverage\n\nMeta\nSubmitter transaction ID Control number\n01M5X21HEPNW92M39Y6091E2VE 655338272\n\nAutizumofnc — eligibility verification record. Not a guarantee of payment.\n4 of 5",
+      "char_count": 242,
+      "token_count": 68,
+      "section_title": "Encounter payer ID                                                Service type codes",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 4,
+        "section_title": "Encounter payer ID                                                Service type codes"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p5_c19",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 5,
+      "chunk_index": 19,
+      "text": "Benefits explanation (summary for staff)\nThe payer, Healthy Blue NC, reports the member has active coverage under the NC MEDICAID CHILD TANF NO COPAY plan, also\ndescribed as NC MCAID TANF - CATEGORICALLY NEEDY CHILD. The group number is NCMCD000 for NORTH CAROLINA\nMEDICAID. The reported plan dates are from October 1, 2026, to October 31, 2026. General health benefit plan coverage states that\nservices are only covered for emergent care outside of Anthem's Blue Cross and Blue Shield Medicaid network; if a service is not\ndeemed emergent, it may not be covered.",
+      "char_count": 563,
+      "token_count": 130,
+      "section_title": "Benefits explanation (summary for staff)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 5,
+        "section_title": "Benefits explanation (summary for staff)"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p5_c20",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 5,
+      "chunk_index": 20,
+      "text": "For most covered services, including Medical Care, Mental Health, Hospital, Emergency Services, and Professional (Physician) Visits,\nthere is active coverage. Co-payments are reported as $0 per visit for both in-network and out-of-network chiropractic spinal\nmanipulation, with authorization noted for out-of-network. For hospital services, co-payments are $0 per visit or per day for both\nin-network and out-of-network, with authorization noted for some services when out-of-network. A $0 co-payment per visit is reported\nfor emergency services and professional (physician) office visits, including specialist visits, with authorization noted for out-of-network\nspecialist visits. Well visits and urgent care also show a $0 co-payment per day for in-network, and for out-of-network with\nauthorization.",
+      "char_count": 802,
+      "token_count": 174,
+      "section_title": "Benefits explanation (summary for staff)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 5,
+        "section_title": "Benefits explanation (summary for staff)"
+      }
+    },
+    {
+      "chunk_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65_p5_c21",
+      "document_id": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e_4bd874054d65",
+      "page_number": 5,
+      "chunk_index": 21,
+      "text": "The member has active coverage for Mental Health benefits. For specific Mental Health services like Residential Substance Abuse\nTreatment Facilities and Psychiatric Residential Treatment Centers, staff are directed to contact the North Carolina Department of\nHealth and Human Services at 800-723-4337 for eligibility or benefit information. Dental care benefits should also be verified by\ncontacting the North Carolina Department of Health and Human Services. Pharmacy benefits require contacting CARELONRX at\n844-594-5084. Vision benefits require contacting EYEMED at 800-521-3605. The primary care provider is KIDZCARE PEDIATRICS\nPC, active from January 1, 2026, with an NPI of 1861627226.\nThe payer includes a disclaimer stating that this notice is not a guarantee of payment. Benefits are subject to all contract limits and the\nmember's status on the date of service, and accumulated amounts such as deductibles may change as additional claims are\nprocessed.\n5 of 5",
+      "char_count": 969,
+      "token_count": 200,
+      "section_title": "Benefits explanation (summary for staff)",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "eligibility_01a17a20-c5d5-739d-ba5a-5557dc333d3e.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.3",
+        "producer": "jsPDF 4.2.1",
+        "creationDate": "D:20261026213224-00'00'",
+        "page_number": 5,
+        "section_title": "Benefits explanation (summary for staff)"
+      }
+    }
+  ]
+}

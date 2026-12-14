@@ -1,0 +1,419 @@
+{
+  "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+  "file_path": "/home/syed/Desktop/Rag model/RAG/data/pdfs/JoYa_SpeechEval.pdf",
+  "file_name": "JoYa_SpeechEval.pdf",
+  "total_pages": 5,
+  "ocr_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "extraction_method": "pymupdf+ocr",
+  "metadata": {
+    "file_name": "JoYa_SpeechEval.pdf",
+    "total_pages": 5,
+    "format": "PDF 1.4",
+    "producer": "Skia/PDF m154"
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Yates, J.\nPage I of 6\nHarnett CountySchools\nSpeech Language Evaluation\nStudent Name Jonah ZyaireYates DOB 2/4/2022\nSchool OEC Chronological Age 4y,5m\nDate of Evaluation 7/13/2026 Grade PK\nExaminer JuleeV.Snyder,M.S.,CCC-SLP\njsnyder@harnett.k12.nc.us\nReferral concerns\nBased on review of theinitial referral,the following targeted areas of academic,behavioral,\nand/or functional need were noted by the team: Speech and language.\nAs a result, a proposal to evaluate for possible Speech/Language Impairment was created.\nThe team considered and rejected evaluationsforDevelopmental Delay and/or OtherHealth\nImpairment atthis time.\nBackground Information\nAccording to the social/developmental history,the family's primary concern is Jonah's\nspeech development. Grandmother reported an unremarkable prenatal and birth history.\nPrenatal care began in June 2021,with no reported medical complications or significant\nstressors during pregnancy. The child was born at full term following a typical labor and\ndelivery, weighing 7 pounds, 2 ounces, and was reported to be in good condition at birth.\nJonahwas diagnosed withADHD on 7/7/2026 and prescribed 12 of a 5mg tab daily in the\nmorning.\nThe report provided by the grandmother from Carolina Child Neurology, PLLC indicated the\nfollowing history: macrocephaly 1/26/2023, external hydrocephalus 1/26/2023, sacral\ndimple 1/26/2023, Disorder of brain 7/7/2026, and maternal schizophrenia.\nJonah's eating habits are described as good, and sleep patterns are reported to be typical.\nDevelopmentally,Jonahreportedly rolled overbetween 1 and 2 months,crawled and pulled\ntostandbetween2 and 4months,andwastoilettrainedby18months.Delayswere\nreported in speech and motor milestones,with independentwalking emerging at\napproximately 30 months, first words at approximately 30 months, and combining words\ninto phrases at approximately36 months.\nBehaviorally, grandmother reported that Jonah has difficulty listening at daycare, tends to\nfollow peers during certain activities, and exhibits tantrums at home.\nJonah lives with an older brother,Moses,who attendsHighland Elementary School.Family\nhistory is significant for ADHD in thebrother. Jonah attends Lil Busy Bodies Day Care. Jonah\nenjoys learning opportunities such as dressing independently,helping set the table,playing\natparks,andparticipatinginswimminglessons.\nConfidential information-for professional purposes only",
+      "char_count": 2405,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "Yates, J.\nPage I of 6\nHarnett CountySchools\nSpeech Language Evaluation\nStudent Name Jonah ZyaireYates DOB 2/4/2022\nSchool OEC Chronological Age 4y,5m\nDate of Evaluation 7/13/2026 Grade PK\nExaminer JuleeV.Snyder,M.S.,CCC-SLP\njsnyder@harnett.k12.nc.us\nReferral concerns\nBased on review of theinitial referral,the following targeted areas of academic,behavioral,\nand/or functional need were noted by the team: Speech and language.\nAs a result, a proposal to evaluate for possible Speech/Language Impairment was created.\nThe team considered and rejected evaluationsforDevelopmental Delay and/or OtherHealth\nImpairment atthis time.\nBackground Information\nAccording to the social/developmental history,the family's primary concern is Jonah's\nspeech development. Grandmother reported an unremarkable prenatal and birth history.\nPrenatal care began in June 2021,with no reported medical complications or significant\nstressors during pregnancy. The child was born at full term following a typical labor and\ndelivery, weighing 7 pounds, 2 ounces, and was reported to be in good condition at birth.\nJonahwas diagnosed withADHD on 7/7/2026 and prescribed 12 of a 5mg tab daily in the\nmorning.\nThe report provided by the grandmother from Carolina Child Neurology, PLLC indicated the\nfollowing history: macrocephaly 1/26/2023, external hydrocephalus 1/26/2023, sacral\ndimple 1/26/2023, Disorder of brain 7/7/2026, and maternal schizophrenia.\nJonah's eating habits are described as good, and sleep patterns are reported to be typical.\nDevelopmentally,Jonahreportedly rolled overbetween 1 and 2 months,crawled and pulled\ntostandbetween2 and 4months,andwastoilettrainedby18months.Delayswere\nreported in speech and motor milestones,with independentwalking emerging at\napproximately 30 months, first words at approximately 30 months, and combining words\ninto phrases at approximately36 months.\nBehaviorally, grandmother reported that Jonah has difficulty listening at daycare, tends to\nfollow peers during certain activities, and exhibits tantrums at home.\nJonah lives with an older brother,Moses,who attendsHighland Elementary School.Family\nhistory is significant for ADHD in thebrother. Jonah attends Lil Busy Bodies Day Care. Jonah\nenjoys learning opportunities such as dressing independently,helping set the table,playing\natparks,andparticipatinginswimminglessons.\nConfidential information-for professional purposes only",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 2,
+      "text": "Yates, J.\nPage 2 of 6\nHearing Screening\nJonah passed a pure-tone hearing screening bilaterally on 5/27/2026 at 20dB at 1K, 2K, and\n4K Hz.\nAssessment Tools/Tests/Strategies\nReviewofPreviousSpeech&LanguageEvaluation\nClinical AssessmentofArticulation andPhonology-2(CAAP-2)\nClinical Observations, Qualitative Assessment\nCELF Preschool-3 DescriptivePragmaticsProfile\nOral Motor/Fluency/Voice/Resonance Screenings\nPrevious Speech Language Evaluation\n2/9/2026\nOral and Written Language Scales-ll (OWLS-2):\nOral Language Composite: 69/Severe; Language Comprehension: 66/Severe; Oral\nExpression: 76/Moderate.\nGoldman-Fristoe Test ofArticulation-3rd edition:\nSounds-in-WordsStandardScore:69,severe\nJonah is seentwice perweekfor 30 minute sessionsfor speech and language therapy at\nPediatricDevelopmental Therapy.\nClinical Assessment of Articulation and Phonology-2 (CAAP-2)\n7/13/2026\nStandard Score: 82\nInitial sound errors: w/r, sh/dg, sh/ch, w/l, f/voiceless th, v/voiced th, t/voi/celess th, fw/tr,\nkw/kl,fw/fl,gw/gl,w/sw;\nFinal sound errors: f/voiceless th,oh/l,v/voiced th,zh/dg,uh/er, uh/or, aw/al,oh/ail.\nJonah's spontaneous speech was generally understood in context.\nClinical Observations and Qualitative Assessment of Speech and Language\nJonah transitioned easily with the speech-language pathologist (SLP) from the playground\ninto the building to look at books together. Upon entering the empty classroom, he washed\nhis hands, walked around the room briefly, then picked up several plastic coins and brought\nthem to the table. When asked, \"How old are you?\" he responded,\"Four.\" He commented, \"I\nneed two coins,\" while showing the therapist the plastic coins he had found.\nJonah thenbrought a container of large Legos to the table and began building while looking\nthrough the speech assessment book.Throughout the activity,he produced spontaneous\nConfidential information-for professional purposes only.",
+      "char_count": 1905,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "Yates, J.\nPage 2 of 6\nHearing Screening\nJonah passed a pure-tone hearing screening bilaterally on 5/27/2026 at 20dB at 1K, 2K, and\n4K Hz.\nAssessment Tools/Tests/Strategies\nReviewofPreviousSpeech&LanguageEvaluation\nClinical AssessmentofArticulation andPhonology-2(CAAP-2)\nClinical Observations, Qualitative Assessment\nCELF Preschool-3 DescriptivePragmaticsProfile\nOral Motor/Fluency/Voice/Resonance Screenings\nPrevious Speech Language Evaluation\n2/9/2026\nOral and Written Language Scales-ll (OWLS-2):\nOral Language Composite: 69/Severe; Language Comprehension: 66/Severe; Oral\nExpression: 76/Moderate.\nGoldman-Fristoe Test ofArticulation-3rd edition:\nSounds-in-WordsStandardScore:69,severe\nJonah is seentwice perweekfor 30 minute sessionsfor speech and language therapy at\nPediatricDevelopmental Therapy.\nClinical Assessment of Articulation and Phonology-2 (CAAP-2)\n7/13/2026\nStandard Score: 82\nInitial sound errors: w/r, sh/dg, sh/ch, w/l, f/voiceless th, v/voiced th, t/voi/celess th, fw/tr,\nkw/kl,fw/fl,gw/gl,w/sw;\nFinal sound errors: f/voiceless th,oh/l,v/voiced th,zh/dg,uh/er, uh/or, aw/al,oh/ail.\nJonah's spontaneous speech was generally understood in context.\nClinical Observations and Qualitative Assessment of Speech and Language\nJonah transitioned easily with the speech-language pathologist (SLP) from the playground\ninto the building to look at books together. Upon entering the empty classroom, he washed\nhis hands, walked around the room briefly, then picked up several plastic coins and brought\nthem to the table. When asked, \"How old are you?\" he responded,\"Four.\" He commented, \"I\nneed two coins,\" while showing the therapist the plastic coins he had found.\nJonah thenbrought a container of large Legos to the table and began building while looking\nthrough the speech assessment book.Throughout the activity,he produced spontaneous\nConfidential information-for professional purposes only.",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 3,
+      "text": "Page3of6\ncomments such as, \"Three by nine,\"\"Three by four,\"\"Ah-ha, that's two threes,\" \"That's two\nfours here,\"\"About to build sixteen,\" and \"Four by four make sixteen.\"\nWhen asked if he liked numbers,heresponded,\"Yeah.\"The therapist asked whether he\nknewhowtomakea turtlewithhishands.Hedidnot,so thetherapistdemonstrated the\nhand movement, which he imitated and appeared to enjoy.\nWhile building,Jonahreadily labeled and repeated words presented during the assessment.\nWhen he did not know the name of a pictured item,he stated,\"1 don't know.\"With\nencouragementtolook again and thinkaboutit,hewassometimesabletogeneratethe\ncorrectword independently;at other times,he needed a verbal model.While looking at a\npicture of a helicopter, he commented, \"That one flies. Helicopters fly off, like a fan do. Look,\nsee? See the fan over there?Like a fan.\" He also said something similar to,\"It talks in there.\"\nWhen the therapist repeated,\"It talks?\"he responded,\"No. It talks.\" The intended meaning\nwasnotclarified,althoughhedidnotbecomefrustratedwhenhewasnotunderstood.\nDuring this interaction, he also commented, \"We almost there, building.\"\nJonah later stated that hewasbuilding a van.Initially,thetherapist interpreted his\nproduction as\"fan.\"After additional clarification,Jonah confirmed that he had intended to\nsay \"van.\" The therapist asked whether they were going somewhere, and Jonah replied, \"No,\nwe not going. I wanna stay in here.\" When asked where the van was going, the therapist\nsuggested pretending to go to Walmart. Jonah responded, \"I don't wanna go to Walmart.\"\nWhen asked what was at Walmart, he first replied, \"I don't know,\" and then said, \"A, B, C.\"\nJonah then stated, \"I find a car at CC too. CC loves cars.\" When asked who CC was, he\nresponded, \"I don't know. CC gone now. CC gone now.\" When asked whether CC was a girl\nor a boy,he answered,\"Girl.\"When asked whether CC was his grandmother,he replied,\n\"Yeah. I love grandmas.\" The therapist commented, \"I love grandmas,\" to which Jonah\nresponded, \"No, I love grandmas. You going to my house too.\" When the therapist asked if\nshe could come to his house, he replied,\"Yeah, sure, sure.\nWhen the therapist asked Jonah to remember how to make the turtlewith his hands,he\nresponded several times,\"I want to build Legos,\"before adding,\"I have to finish this first,\nokay?\" The therapist modeled waiting strategies and discussed appropriate activitieswhile\nwaiting. Jonah attended to these suggestions while completing his Lego structure.\nJonah decided that the therapist also needed blocks and independently retrieved a bin from\nthe shelf. When the therapist again attempted to see whether he remembered how to make\nthe turtle with his hands, he appeared more interested in continuing his Lego construction\nthan participating in the imitation task.\nHe commented,\"You have tobuild a car likeme,\"followed by,\" can'tsee wheels overhere,\nwheelsoverthere,\"whilepointing toward ashelf.Heindependentlywalked to the shelf and\nstated,\"Weneed lions,\"butreturnedwitha dinosaurinstead.Whenaskedwhatwason the\ndinosaur's head (a horn),he replied,\"I don't know.\"He then stated,\"We need more\ndinosaurs,\"and returned with two additional dinosaurs and a cow.He counted the objects,\nsaying,\"One, two, three,four.\"When the therapist held up the cow and asked whatit was,\nConfidential information-for professional purposes only.",
+      "char_count": 3368,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "Yates,J.\nPage3of6\ncomments such as, \"Three by nine,\"\"Three by four,\"\"Ah-ha, that's two threes,\" \"That's two\nfours here,\"\"About to build sixteen,\" and \"Four by four make sixteen.\"\nWhen asked if he liked numbers,heresponded,\"Yeah.\"The therapist asked whether he\nknewhowtomakea turtlewithhishands.Hedidnot,so thetherapistdemonstrated the\nhand movement, which he imitated and appeared to enjoy.\nWhile building,Jonahreadily labeled and repeated words presented during the assessment.\nWhen he did not know the name of a pictured item,he stated,\"1 don't know.\"With\nencouragementtolook again and thinkaboutit,hewassometimesabletogeneratethe\ncorrectword independently;at other times,he needed a verbal model.While looking at a\npicture of a helicopter, he commented, \"That one flies. Helicopters fly off, like a fan do. Look,\nsee? See the fan over there?Like a fan.\" He also said something similar to,\"It talks in there.\"\nWhen the therapist repeated,\"It talks?\"he responded,\"No. It talks.\" The intended meaning\nwasnotclarified,althoughhedidnotbecomefrustratedwhenhewasnotunderstood.\nDuring this interaction, he also commented, \"We almost there, building.\"\nJonah later stated that hewasbuilding a van.Initially,thetherapist interpreted his\nproduction as\"fan.\"After additional clarification,Jonah confirmed that he had intended to\nsay \"van.\" The therapist asked whether they were going somewhere, and Jonah replied, \"No,\nwe not going. I wanna stay in here.\" When asked where the van was going, the therapist\nsuggested pretending to go to Walmart. Jonah responded, \"I don't wanna go to Walmart.\"\nWhen asked what was at Walmart, he first replied, \"I don't know,\" and then said, \"A, B, C.\"\nJonah then stated, \"I find a car at CC too. CC loves cars.\" When asked who CC was, he\nresponded, \"I don't know. CC gone now. CC gone now.\" When asked whether CC was a girl\nor a boy,he answered,\"Girl.\"When asked whether CC was his grandmother,he replied,\n\"Yeah. I love grandmas.\" The therapist commented, \"I love grandmas,\" to which Jonah\nresponded, \"No, I love grandmas. You going to my house too.\" When the therapist asked if\nshe could come to his house, he replied,\"Yeah, sure, sure.\nWhen the therapist asked Jonah to remember how to make the turtlewith his hands,he\nresponded several times,\"I want to build Legos,\"before adding,\"I have to finish this first,\nokay?\" The therapist modeled waiting strategies and discussed appropriate activitieswhile\nwaiting. Jonah attended to these suggestions while completing his Lego structure.\nJonah decided that the therapist also needed blocks and independently retrieved a bin from\nthe shelf. When the therapist again attempted to see whether he remembered how to make\nthe turtle with his hands, he appeared more interested in continuing his Lego construction\nthan participating in the imitation task.\nHe commented,\"You have tobuild a car likeme,\"followed by,\" can'tsee wheels overhere,\nwheelsoverthere,\"whilepointing toward ashelf.Heindependentlywalked to the shelf and\nstated,\"Weneed lions,\"butreturnedwitha dinosaurinstead.Whenaskedwhatwason the\ndinosaur's head (a horn),he replied,\"I don't know.\"He then stated,\"We need more\ndinosaurs,\"and returned with two additional dinosaurs and a cow.He counted the objects,\nsaying,\"One, two, three,four.\"When the therapist held up the cow and asked whatit was,\nConfidential information-for professional purposes only.",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 4,
+      "text": "Page4of6\nhe responded,\"Cowboy.\" The therapist suggested trading it for another dinosaur, but he\nJonah then got up to look for a robot. He requested the robot appropriately by saying,\n\"Please.\"\nWhen the therapist asked whether he had finished with the Legos, he replied, \"No,\"before\nplace.He also noticed a flag in the room and commented,\"That's a flag.\"\nReturning to the blocks, Jonah stated,\"l'm gonna build mine really big. I'm gonna win. Mine's\nso big like yours. I'll build it bigger. You build a tower like this big. Yeah, just like this.\"\nresponded, \"Miss Gofree will give you pancakes.\"When the therapist said she also wanted\nWhile discussing fruits, the therapist asked where apples come from. Jonah answered,\"At\nthe store!\" When asked where apples come from before they reach the store, he replied,\n\"Home...over there.\" When asked where apples grow, he responded,\"Apple grows on\nflowers.\" As he continued building, Jonah commented, \"I'll make it higher than yours.\"\nHe requested to listen to Baby Shark. The therapist agreed after they cleaned up the blocks.\nJonah assisted with cleanup while commenting on objects around the room and directing\nI wanna hold it.\" He accepted the therapist's response that she would hold the device.\nWhen the therapist tapped her foot to the beat,Jonah commented,\"Stop your foot.\"He then\nsat on the therapist's lap,watched thevideo,and sang along briefly.When asked whether\nhe wanted to hear the song again, he responded, \"No.\"\nAt the conclusion of the observation,Jonah appeared somewhat reluctant to return outside\nand requested togo to the office instead.\nCELF Preschool-3 Descriptive Pragmatics Profile (DPP)\nThe Descriptive Pragmatics Profile (DPP) was completed by Jonah's teacher to evaluate his\nuse of verbal and nonverbal communication skills during everyday classroom interactions.\nRatings indicate that Jonah demonstrates emerging pragmatic language skills, with relative\nstrengthsinbasicsocial communication and receptiveinteractions and greaterdifficultywith\nmorecomplexconversational and informational languageskills.\nWithinNonverbal CommunicationSkills,the teacherreported thatJonahdemonstrates\nsome appropriate use of facial expressions, gestures, eye gaze, and responses to familiar\nConfidential information-forprofessional purposes only.",
+      "char_count": 2296,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "Yates,J.\nPage4of6\nhe responded,\"Cowboy.\" The therapist suggested trading it for another dinosaur, but he\nJonah then got up to look for a robot. He requested the robot appropriately by saying,\n\"Please.\"\nWhen the therapist asked whether he had finished with the Legos, he replied, \"No,\"before\nplace.He also noticed a flag in the room and commented,\"That's a flag.\"\nReturning to the blocks, Jonah stated,\"l'm gonna build mine really big. I'm gonna win. Mine's\nso big like yours. I'll build it bigger. You build a tower like this big. Yeah, just like this.\"\nresponded, \"Miss Gofree will give you pancakes.\"When the therapist said she also wanted\nWhile discussing fruits, the therapist asked where apples come from. Jonah answered,\"At\nthe store!\" When asked where apples come from before they reach the store, he replied,\n\"Home...over there.\" When asked where apples grow, he responded,\"Apple grows on\nflowers.\" As he continued building, Jonah commented, \"I'll make it higher than yours.\"\nHe requested to listen to Baby Shark. The therapist agreed after they cleaned up the blocks.\nJonah assisted with cleanup while commenting on objects around the room and directing\nI wanna hold it.\" He accepted the therapist's response that she would hold the device.\nWhen the therapist tapped her foot to the beat,Jonah commented,\"Stop your foot.\"He then\nsat on the therapist's lap,watched thevideo,and sang along briefly.When asked whether\nhe wanted to hear the song again, he responded, \"No.\"\nAt the conclusion of the observation,Jonah appeared somewhat reluctant to return outside\nand requested togo to the office instead.\nCELF Preschool-3 Descriptive Pragmatics Profile (DPP)\nThe Descriptive Pragmatics Profile (DPP) was completed by Jonah's teacher to evaluate his\nuse of verbal and nonverbal communication skills during everyday classroom interactions.\nRatings indicate that Jonah demonstrates emerging pragmatic language skills, with relative\nstrengthsinbasicsocial communication and receptiveinteractions and greaterdifficultywith\nmorecomplexconversational and informational languageskills.\nWithinNonverbal CommunicationSkills,the teacherreported thatJonahdemonstrates\nsome appropriate use of facial expressions, gestures, eye gaze, and responses to familiar\nConfidential information-forprofessional purposes only.",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 5,
+      "text": "Page 5 of 6\nWithin ConversationalRoutines andSkills,theteacherindicated thatJonahsometimes\neye contact,initiating interactions,participating in pretend play, and following basic\nconversationalrules.More advanced conversational skills,suchassymbolicplay,introducing\nconsistently.\nWithin Asking for, Giving, and Responding to Information, the teacher reported that Jonah\ndemonstrates some emerging receptive and expressive communication skills, including\nfollowing directions, seeking assistance, and responding to others. Skills involving asking\nquestions for clarification,offering help,and retelling experiences or events in sequence\nwerereported as occurring infrequently or notyetobserved.\nOverall,teacherratingsindicatethat Jonah demonstrates developing pragmaticlanguage\nskills,with foundational social communication abilitiespresentbutinconsistent.Asfor all\nchildren in a supportive learning environment,gentle adult support maybe beneficial for his\nconversational reciprocity, classroom participation, and communicating information\neffectivelywithpeersandadults.\nScaled Score:6,Below Average\nOral Motor/Fluency/Voice/Resonance Screenings\nJonah completed the oral mechanism examination without difficulty. Oral structures,range\nof motion, and oral motor function appeared adequate for speech production.Vocal quality\nandresonanceappeared appropriate.Severalinstancesofsingle-wordrepetitions(2-3),\ninitial sound repetitions (1-2), and two separate initial sound prolongations lasting\ncommunication, and Jonah did not appear aware of or bothered by them. Continued\nmonitoringoffluencyisrecommended.\nVocal quality and resonance were appropriate. No hoarseness or harshness of the voice\nnoted.\nSummary of evaluation results, observations, and/or other measures\nOverall, assessment findings indicate that Jonah continues to demonstrate delays in speech\nand language development despiteparticipation in outpatient speech-language therapy\ntwiceweekly.Comparedto thepreviousevaluation completed inFebruary2026,current\nassessment results suggest progress in speech sound production, with articulation skills\ns\ncontinue to occasionally reduce overall intelligibility, particularly with later-developing\nsoundsand consonantblends.\nLanguage assessment, teacher ratings, and clinical observations indicate ongoing\nweaknessesinreceptive,expressive,andpragmaticlanguageskillsthatimpactfunctional\nConfidential information-forprofessional purposes only.",
+      "char_count": 2442,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "Yates,J.\nPage 5 of 6\nWithin ConversationalRoutines andSkills,theteacherindicated thatJonahsometimes\neye contact,initiating interactions,participating in pretend play, and following basic\nconversationalrules.More advanced conversational skills,suchassymbolicplay,introducing\nconsistently.\nWithin Asking for, Giving, and Responding to Information, the teacher reported that Jonah\ndemonstrates some emerging receptive and expressive communication skills, including\nfollowing directions, seeking assistance, and responding to others. Skills involving asking\nquestions for clarification,offering help,and retelling experiences or events in sequence\nwerereported as occurring infrequently or notyetobserved.\nOverall,teacherratingsindicatethat Jonah demonstrates developing pragmaticlanguage\nskills,with foundational social communication abilitiespresentbutinconsistent.Asfor all\nchildren in a supportive learning environment,gentle adult support maybe beneficial for his\nconversational reciprocity, classroom participation, and communicating information\neffectivelywithpeersandadults.\nScaled Score:6,Below Average\nOral Motor/Fluency/Voice/Resonance Screenings\nJonah completed the oral mechanism examination without difficulty. Oral structures,range\nof motion, and oral motor function appeared adequate for speech production.Vocal quality\nandresonanceappeared appropriate.Severalinstancesofsingle-wordrepetitions(2-3),\ninitial sound repetitions (1-2), and two separate initial sound prolongations lasting\ncommunication, and Jonah did not appear aware of or bothered by them. Continued\nmonitoringoffluencyisrecommended.\nVocal quality and resonance were appropriate. No hoarseness or harshness of the voice\nnoted.\nSummary of evaluation results, observations, and/or other measures\nOverall, assessment findings indicate that Jonah continues to demonstrate delays in speech\nand language development despiteparticipation in outpatient speech-language therapy\ntwiceweekly.Comparedto thepreviousevaluation completed inFebruary2026,current\nassessment results suggest progress in speech sound production, with articulation skills\ns\ncontinue to occasionally reduce overall intelligibility, particularly with later-developing\nsoundsand consonantblends.\nLanguage assessment, teacher ratings, and clinical observations indicate ongoing\nweaknessesinreceptive,expressive,andpragmaticlanguageskillsthatimpactfunctional\nConfidential information-forprofessional purposes only.",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p1_c0",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "Yates, J.\nPage I of 6\nHarnett CountySchools\nSpeech Language Evaluation\nStudent Name Jonah ZyaireYates DOB 2/4/2022\nSchool OEC Chronological Age 4y,5m\nDate of Evaluation 7/13/2026 Grade PK\nExaminer JuleeV.Snyder,M.S.,CCC-SLP\njsnyder@harnett.k12.nc.us\nReferral concerns\nBased on review of theinitial referral,the following targeted areas of academic,behavioral,\nand/or functional need were noted by the team: Speech and language.\nAs a result, a proposal to evaluate for possible Speech/Language Impairment was created.\nThe team considered and rejected evaluationsforDevelopmental Delay and/or OtherHealth\nImpairment atthis time.\nBackground Information\nAccording to the social/developmental history,the family's primary concern is Jonah's\nspeech development. Grandmother reported an unremarkable prenatal and birth history.\nPrenatal care began in June 2021,with no reported medical complications or significant",
+      "char_count": 907,
+      "token_count": 219,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 1,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p1_c1",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 1,
+      "chunk_index": 1,
+      "text": "speech development. Grandmother reported an unremarkable prenatal and birth history.\nPrenatal care began in June 2021,with no reported medical complications or significant\nstressors during pregnancy. The child was born at full term following a typical labor and\ndelivery, weighing 7 pounds, 2 ounces, and was reported to be in good condition at birth.\nJonahwas diagnosed withADHD on 7/7/2026 and prescribed 12 of a 5mg tab daily in the\nmorning.\nThe report provided by the grandmother from Carolina Child Neurology, PLLC indicated the\nfollowing history: macrocephaly 1/26/2023, external hydrocephalus 1/26/2023, sacral\ndimple 1/26/2023, Disorder of brain 7/7/2026, and maternal schizophrenia.\nJonah's eating habits are described as good, and sleep patterns are reported to be typical.\nDevelopmentally,Jonahreportedly rolled overbetween 1 and 2 months,crawled and pulled",
+      "char_count": 868,
+      "token_count": 204,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 1,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p1_c2",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 1,
+      "chunk_index": 2,
+      "text": "Jonah's eating habits are described as good, and sleep patterns are reported to be typical.\nDevelopmentally,Jonahreportedly rolled overbetween 1 and 2 months,crawled and pulled\ntostandbetween2 and 4months,andwastoilettrainedby18months.Delayswere\nreported in speech and motor milestones,with independentwalking emerging at\napproximately 30 months, first words at approximately 30 months, and combining words\ninto phrases at approximately36 months.\nBehaviorally, grandmother reported that Jonah has difficulty listening at daycare, tends to\nfollow peers during certain activities, and exhibits tantrums at home.\nJonah lives with an older brother,Moses,who attendsHighland Elementary School.Family\nhistory is significant for ADHD in thebrother. Jonah attends Lil Busy Bodies Day Care. Jonah\nenjoys learning opportunities such as dressing independently,helping set the table,playing\natparks,andparticipatinginswimminglessons.\nConfidential information-for professional purposes only",
+      "char_count": 977,
+      "token_count": 203,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 1,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p2_c3",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 2,
+      "chunk_index": 3,
+      "text": "Yates, J.\nPage 2 of 6\nHearing Screening\nJonah passed a pure-tone hearing screening bilaterally on 5/27/2026 at 20dB at 1K, 2K, and\n4K Hz.\nAssessment Tools/Tests/Strategies\nReviewofPreviousSpeech&LanguageEvaluation\nClinical AssessmentofArticulation andPhonology-2(CAAP-2)\nClinical Observations, Qualitative Assessment\nCELF Preschool-3 DescriptivePragmaticsProfile\nOral Motor/Fluency/Voice/Resonance Screenings\nPrevious Speech Language Evaluation\n2/9/2026\nOral and Written Language Scales-ll (OWLS-2):\nOral Language Composite: 69/Severe; Language Comprehension: 66/Severe; Oral\nExpression: 76/Moderate.\nGoldman-Fristoe Test ofArticulation-3rd edition:\nSounds-in-WordsStandardScore:69,severe\nJonah is seentwice perweekfor 30 minute sessionsfor speech and language therapy at\nPediatricDevelopmental Therapy.\nClinical Assessment of Articulation and Phonology-2 (CAAP-2)",
+      "char_count": 864,
+      "token_count": 220,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 2,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p2_c4",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 2,
+      "chunk_index": 4,
+      "text": "PediatricDevelopmental Therapy.\nClinical Assessment of Articulation and Phonology-2 (CAAP-2)\n7/13/2026\nStandard Score: 82\nInitial sound errors: w/r, sh/dg, sh/ch, w/l, f/voiceless th, v/voiced th, t/voi/celess th, fw/tr,\nkw/kl,fw/fl,gw/gl,w/sw;\nFinal sound errors: f/voiceless th,oh/l,v/voiced th,zh/dg,uh/er, uh/or, aw/al,oh/ail.\nJonah's spontaneous speech was generally understood in context.\nClinical Observations and Qualitative Assessment of Speech and Language\nJonah transitioned easily with the speech-language pathologist (SLP) from the playground\ninto the building to look at books together. Upon entering the empty classroom, he washed\nhis hands, walked around the room briefly, then picked up several plastic coins and brought",
+      "char_count": 737,
+      "token_count": 216,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 2,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p2_c5",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 2,
+      "chunk_index": 5,
+      "text": "into the building to look at books together. Upon entering the empty classroom, he washed\nhis hands, walked around the room briefly, then picked up several plastic coins and brought\nthem to the table. When asked, \"How old are you?\" he responded,\"Four.\" He commented, \"I\nneed two coins,\" while showing the therapist the plastic coins he had found.\nJonah thenbrought a container of large Legos to the table and began building while looking\nthrough the speech assessment book.Throughout the activity,he produced spontaneous\nConfidential information-for professional purposes only.",
+      "char_count": 577,
+      "token_count": 116,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 2,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p3_c6",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 3,
+      "chunk_index": 6,
+      "text": "Page3of6\ncomments such as, \"Three by nine,\"\"Three by four,\"\"Ah-ha, that's two threes,\" \"That's two\nfours here,\"\"About to build sixteen,\" and \"Four by four make sixteen.\"\nWhen asked if he liked numbers,heresponded,\"Yeah.\"The therapist asked whether he\nknewhowtomakea turtlewithhishands.Hedidnot,so thetherapistdemonstrated the\nhand movement, which he imitated and appeared to enjoy.\nWhile building,Jonahreadily labeled and repeated words presented during the assessment.\nWhen he did not know the name of a pictured item,he stated,\"1 don't know.\"With\nencouragementtolook again and thinkaboutit,hewassometimesabletogeneratethe\ncorrectword independently;at other times,he needed a verbal model.While looking at a\npicture of a helicopter, he commented, \"That one flies. Helicopters fly off, like a fan do. Look,",
+      "char_count": 806,
+      "token_count": 219,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 3,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p3_c7",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 3,
+      "chunk_index": 7,
+      "text": "picture of a helicopter, he commented, \"That one flies. Helicopters fly off, like a fan do. Look,\nsee? See the fan over there?Like a fan.\" He also said something similar to,\"It talks in there.\"\nWhen the therapist repeated,\"It talks?\"he responded,\"No. It talks.\" The intended meaning\nwasnotclarified,althoughhedidnotbecomefrustratedwhenhewasnotunderstood.\nDuring this interaction, he also commented, \"We almost there, building.\"\nJonah later stated that hewasbuilding a van.Initially,thetherapist interpreted his\nproduction as\"fan.\"After additional clarification,Jonah confirmed that he had intended to\nsay \"van.\" The therapist asked whether they were going somewhere, and Jonah replied, \"No,\nwe not going. I wanna stay in here.\" When asked where the van was going, the therapist\nsuggested pretending to go to Walmart. Jonah responded, \"I don't wanna go to Walmart.\"",
+      "char_count": 864,
+      "token_count": 217,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 3,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p3_c8",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 3,
+      "chunk_index": 8,
+      "text": "suggested pretending to go to Walmart. Jonah responded, \"I don't wanna go to Walmart.\"\nWhen asked what was at Walmart, he first replied, \"I don't know,\" and then said, \"A, B, C.\"\nJonah then stated, \"I find a car at CC too. CC loves cars.\" When asked who CC was, he\nresponded, \"I don't know. CC gone now. CC gone now.\" When asked whether CC was a girl\nor a boy,he answered,\"Girl.\"When asked whether CC was his grandmother,he replied,\n\"Yeah. I love grandmas.\" The therapist commented, \"I love grandmas,\" to which Jonah\nresponded, \"No, I love grandmas. You going to my house too.\" When the therapist asked if\nshe could come to his house, he replied,\"Yeah, sure, sure.\nWhen the therapist asked Jonah to remember how to make the turtlewith his hands,he",
+      "char_count": 747,
+      "token_count": 207,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 3,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p3_c9",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 3,
+      "chunk_index": 9,
+      "text": "she could come to his house, he replied,\"Yeah, sure, sure.\nWhen the therapist asked Jonah to remember how to make the turtlewith his hands,he\nresponded several times,\"I want to build Legos,\"before adding,\"I have to finish this first,\nokay?\" The therapist modeled waiting strategies and discussed appropriate activitieswhile\nwaiting. Jonah attended to these suggestions while completing his Lego structure.\nJonah decided that the therapist also needed blocks and independently retrieved a bin from\nthe shelf. When the therapist again attempted to see whether he remembered how to make\nthe turtle with his hands, he appeared more interested in continuing his Lego construction\nthan participating in the imitation task.\nHe commented,\"You have tobuild a car likeme,\"followed by,\" can'tsee wheels overhere,\nwheelsoverthere,\"whilepointing toward ashelf.Heindependentlywalked to the shelf and\nstated,\"Weneed lions,\"butreturnedwitha dinosaurinstead.Whenaskedwhatwason the",
+      "char_count": 963,
+      "token_count": 215,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 3,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p3_c10",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 3,
+      "chunk_index": 10,
+      "text": "stated,\"Weneed lions,\"butreturnedwitha dinosaurinstead.Whenaskedwhatwason the\ndinosaur's head (a horn),he replied,\"I don't know.\"He then stated,\"We need more\ndinosaurs,\"and returned with two additional dinosaurs and a cow.He counted the objects,\nsaying,\"One, two, three,four.\"When the therapist held up the cow and asked whatit was,\nConfidential information-for professional purposes only.",
+      "char_count": 389,
+      "token_count": 105,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 3,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p4_c11",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 4,
+      "chunk_index": 11,
+      "text": "Page4of6\nhe responded,\"Cowboy.\" The therapist suggested trading it for another dinosaur, but he\nJonah then got up to look for a robot. He requested the robot appropriately by saying,\n\"Please.\"\nWhen the therapist asked whether he had finished with the Legos, he replied, \"No,\"before\nplace.He also noticed a flag in the room and commented,\"That's a flag.\"\nReturning to the blocks, Jonah stated,\"l'm gonna build mine really big. I'm gonna win. Mine's\nso big like yours. I'll build it bigger. You build a tower like this big. Yeah, just like this.\"\nresponded, \"Miss Gofree will give you pancakes.\"When the therapist said she also wanted\nWhile discussing fruits, the therapist asked where apples come from. Jonah answered,\"At\nthe store!\" When asked where apples come from before they reach the store, he replied,\n\"Home...over there.\" When asked where apples grow, he responded,\"Apple grows on",
+      "char_count": 887,
+      "token_count": 217,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 4,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p4_c12",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 4,
+      "chunk_index": 12,
+      "text": "\"Home...over there.\" When asked where apples grow, he responded,\"Apple grows on\nflowers.\" As he continued building, Jonah commented, \"I'll make it higher than yours.\"\nHe requested to listen to Baby Shark. The therapist agreed after they cleaned up the blocks.\nJonah assisted with cleanup while commenting on objects around the room and directing\nI wanna hold it.\" He accepted the therapist's response that she would hold the device.\nWhen the therapist tapped her foot to the beat,Jonah commented,\"Stop your foot.\"He then\nsat on the therapist's lap,watched thevideo,and sang along briefly.When asked whether\nhe wanted to hear the song again, he responded, \"No.\"\nAt the conclusion of the observation,Jonah appeared somewhat reluctant to return outside\nand requested togo to the office instead.\nCELF Preschool-3 Descriptive Pragmatics Profile (DPP)\nThe Descriptive Pragmatics Profile (DPP) was completed by Jonah's teacher to evaluate his",
+      "char_count": 935,
+      "token_count": 210,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 4,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p4_c13",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 4,
+      "chunk_index": 13,
+      "text": "CELF Preschool-3 Descriptive Pragmatics Profile (DPP)\nThe Descriptive Pragmatics Profile (DPP) was completed by Jonah's teacher to evaluate his\nuse of verbal and nonverbal communication skills during everyday classroom interactions.\nRatings indicate that Jonah demonstrates emerging pragmatic language skills, with relative\nstrengthsinbasicsocial communication and receptiveinteractions and greaterdifficultywith\nmorecomplexconversational and informational languageskills.\nWithinNonverbal CommunicationSkills,the teacherreported thatJonahdemonstrates\nsome appropriate use of facial expressions, gestures, eye gaze, and responses to familiar\nConfidential information-forprofessional purposes only.",
+      "char_count": 696,
+      "token_count": 145,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 4,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p5_c14",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 5,
+      "chunk_index": 14,
+      "text": "Page 5 of 6\nWithin ConversationalRoutines andSkills,theteacherindicated thatJonahsometimes\neye contact,initiating interactions,participating in pretend play, and following basic\nconversationalrules.More advanced conversational skills,suchassymbolicplay,introducing\nconsistently.\nWithin Asking for, Giving, and Responding to Information, the teacher reported that Jonah\ndemonstrates some emerging receptive and expressive communication skills, including\nfollowing directions, seeking assistance, and responding to others. Skills involving asking\nquestions for clarification,offering help,and retelling experiences or events in sequence\nwerereported as occurring infrequently or notyetobserved.\nOverall,teacherratingsindicatethat Jonah demonstrates developing pragmaticlanguage\nskills,with foundational social communication abilitiespresentbutinconsistent.Asfor all\nchildren in a supportive learning environment,gentle adult support maybe beneficial for his\nconversational reciprocity, classroom participation, and communicating information\neffectivelywithpeersandadults.\nScaled Score:6,Below Average",
+      "char_count": 1098,
+      "token_count": 213,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 5,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p5_c15",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 5,
+      "chunk_index": 15,
+      "text": "conversational reciprocity, classroom participation, and communicating information\neffectivelywithpeersandadults.\nScaled Score:6,Below Average\nOral Motor/Fluency/Voice/Resonance Screenings\nJonah completed the oral mechanism examination without difficulty. Oral structures,range\nof motion, and oral motor function appeared adequate for speech production.Vocal quality\nandresonanceappeared appropriate.Severalinstancesofsingle-wordrepetitions(2-3),\ninitial sound repetitions (1-2), and two separate initial sound prolongations lasting\ncommunication, and Jonah did not appear aware of or bothered by them. Continued\nmonitoringoffluencyisrecommended.\nVocal quality and resonance were appropriate. No hoarseness or harshness of the voice\nnoted.\nSummary of evaluation results, observations, and/or other measures\nOverall, assessment findings indicate that Jonah continues to demonstrate delays in speech\nand language development despiteparticipation in outpatient speech-language therapy\ntwiceweekly.Comparedto thepreviousevaluation completed inFebruary2026,current",
+      "char_count": 1059,
+      "token_count": 215,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 5,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "JoYa_SpeechEval_2ba15e0860c6_p5_c16",
+      "document_id": "JoYa_SpeechEval_2ba15e0860c6",
+      "page_number": 5,
+      "chunk_index": 16,
+      "text": "and language development despiteparticipation in outpatient speech-language therapy\ntwiceweekly.Comparedto thepreviousevaluation completed inFebruary2026,current\nassessment results suggest progress in speech sound production, with articulation skills\ns\ncontinue to occasionally reduce overall intelligibility, particularly with later-developing\nsoundsand consonantblends.\nLanguage assessment, teacher ratings, and clinical observations indicate ongoing\nweaknessesinreceptive,expressive,andpragmaticlanguageskillsthatimpactfunctional\nConfidential information-forprofessional purposes only.",
+      "char_count": 588,
+      "token_count": 117,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "JoYa_SpeechEval.pdf",
+        "total_pages": 5,
+        "format": "PDF 1.4",
+        "producer": "Skia/PDF m154",
+        "page_number": 5,
+        "section_title": ""
+      }
+    }
+  ]
+}

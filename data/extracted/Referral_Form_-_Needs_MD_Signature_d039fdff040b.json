@@ -1,0 +1,239 @@
+{
+  "document_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b",
+  "file_path": "/home/syed/Desktop/Rag model/RAG/data/pdfs/Referral_Form_-_Needs_MD_Signature.pdf",
+  "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+  "total_pages": 4,
+  "ocr_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "extraction_method": "pymupdf+ocr",
+  "metadata": {
+    "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+    "total_pages": 4,
+    "format": "PDF 1.3",
+    "author": "https://imagemagick.org",
+    "creator": "https://imagemagick.org",
+    "producer": "https://imagemagick.org",
+    "creationDate": "D:20261024170403",
+    "modDate": "D:20261024170403"
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "FAXSHEET\nDate: 10/24/2026 01:00:53AM\nTo: Autizum of NC, Referral\nSubject: Referrals\nFax Number: (919)910-0792\nTo Company:\nFrom Name: Pickering,Christopher\nFrom Company: KC Northside\nFrom Facility: KC Northside\nSupport Contact: 910-423-7337\nNumber of Pages(s): 4\nThe documents accompanying this telecopy transmission\ncontain confidential information belonging to the sender\nthat may be legally privileged. The information is intended\nonly for the use of the individual(s) or entity named above.\nIf you are not the intended recipient, you are hereby\nnotified that any disclosure, copying, distribution, or taking\nof any action in reliance on the contents of this telecopied\ninformation is strictly prohibited. lf you have received this\ntelecopy in error, please immediately notify us by\ntelephone at the number above to arrange for return of the\noriginal document to us. Thank you.",
+      "char_count": 879,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "FAXSHEET\nDate: 10/24/2026 01:00:53AM\nTo: Autizum of NC, Referral\nSubject: Referrals\nFax Number: (919)910-0792\nTo Company:\nFrom Name: Pickering,Christopher\nFrom Company: KC Northside\nFrom Facility: KC Northside\nSupport Contact: 910-423-7337\nNumber of Pages(s): 4\nThe documents accompanying this telecopy transmission\ncontain confidential information belonging to the sender\nthat may be legally privileged. The information is intended\nonly for the use of the individual(s) or entity named above.\nIf you are not the intended recipient, you are hereby\nnotified that any disclosure, copying, distribution, or taking\nof any action in reliance on the contents of this telecopied\ninformation is strictly prohibited. lf you have received this\ntelecopy in error, please immediately notify us by\ntelephone at the number above to arrange for return of the\noriginal document to us. Thank you.",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 2,
+      "text": "PatientName:YATES,JONAH,DOB:02/04/2022,Acc0untNo:919651\nFax Cover Letter\nSaturday, Oct 24, 2026\nTo,\nAutizum of NC, Referral\nWILLIAMS, ASHLEY,\n1915 K.M. Wicker Memorial Dr, suite B\nKC Northside 5617 RAMSEY S\nSanford NC\nFAYETTEVILLE N\n919-910-4058\n* 910-423-733\nSubject: Autism , EVALUATE AND\nTREAT REFERRALS\nJoin the Network\nInstantly connect with thousands of medical professionals and care providers and securely send and receive clinical information to further co-ordination of care.\nExchange Referrals and Patient Records electronically\nNo Papers, No Faxes.\nJoin the Network and get to\nMeaningful Use Stage 2.\nExchangeReferrals andPatient Recordselectronically\nTo join now, please visit\nwww.jointhenetwork.com\nPowered by eClinicalWorks",
+      "char_count": 738,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "PatientName:YATES,JONAH,DOB:02/04/2022,Acc0untNo:919651\nFax Cover Letter\nSaturday, Oct 24, 2026\nTo,\nAutizum of NC, Referral\nWILLIAMS, ASHLEY,\n1915 K.M. Wicker Memorial Dr, suite B\nKC Northside 5617 RAMSEY S\nSanford NC\nFAYETTEVILLE N\n919-910-4058\n* 910-423-733\nSubject: Autism , EVALUATE AND\nTREAT REFERRALS\nJoin the Network\nInstantly connect with thousands of medical professionals and care providers and securely send and receive clinical information to further co-ordination of care.\nExchange Referrals and Patient Records electronically\nNo Papers, No Faxes.\nJoin the Network and get to\nMeaningful Use Stage 2.\nExchangeReferrals andPatient Recordselectronically\nTo join now, please visit\nwww.jointhenetwork.com\nPowered by eClinicalWorks",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 3,
+      "text": "Patient Name:YATES,JONAH,DOB:02/04/2022,Account No:919651\nYATES , JONAH Z DOB: 02/04/2022 (4 yo M) Acc No. 919651\nREFERRAL\nCreation Date: 10/15/2026 Priority: Routine\nPatient Information\nName YATES,JONAH Z Date of Birth 02/04/2022\nAddress 268CRYSTALSPRING DR,Sanford,NC Cell Phone 910-261-0350\n27332\nHome Phone 910-261-0350 Work Phone 910-261-0350\nEmail ID yatescynthiad2@gmail.com\nPrimary Insurance\nName HEALTHY BLUE MEDICAID (V) Subscriber YATES, JONAH Z\nName\nPhone 844-594-5072 Subscriber 268CRYSTAL SPRING DR,Sanford,NC\nAddress 27332\nSubscriber 02/04/2022 Subscriber 910-261-0350\nDOB Phone\nMembership GJN732405214\nNumber\nFrom Provider\nName WILLIAMS, ASHLEY, N Specialty Pediatrics\nAddress 785HOOD FARMRD,CLAYTON,NC Provider NPI 1174255590\n275209027\nEmail awilliams@kidzcare.com\nPhone 910-423-7337\nFax (910) 480-3029 Facility Name KC Northside\nFacility Address 5617 RAMSEY ST, FAYETTEVILLE, NC, Facility Phone 910-423-7337\n28311-1423\nFacility Fax (910) 480-3029\nTo Provider\nName Autizum of Nc, Referral Specialty ABA Therapy\nAddress 1915 K.M.Wicker Memorial Dr, suite B,\nSanford, NC 27330\nEmail intake@autizum.com\nPhone 919-910-4058\nFax (919) 910-0792\nOther Referral Information\nReferral is valid\nfrom 10/15/2026until10/15/2027\nReasons Autism\nEVALUATEAND TREAT\nDiagnosis F84.0 - Autism spectrum\nUnit Type V (VISIT)\nElectronically signed by Ashley Nicole Williams, PA-C",
+      "char_count": 1371,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "Patient Name:YATES,JONAH，DOB:02/04/2022,Account No:919651\nYATES , JONAH Z DOB: 02/04/2022 (4 yo M) Acc No. 919651\nREFERRAL\nCreation Date: 10/15/2026 Priority: Routine\nPatient Information\nName YATES,JONAH Z Date of Birth 02/04/2022\nAddress 268CRYSTALSPRING DR,Sanford,NC Cell Phone 910-261-0350\n27332\nHome Phone 910-261-0350 Work Phone 910-261-0350\nEmail ID yatescynthiad2@gmail.com\nPrimary Insurance\nName HEALTHY BLUE MEDICAID (V) Subscriber YATES, JONAH Z\nName\nPhone 844-594-5072 Subscriber 268CRYSTAL SPRING DR,Sanford,NC\nAddress 27332\nSubscriber 02/04/2022 Subscriber 910-261-0350\nDOB Phone\nMembership GJN732405214\nNumber\nFrom Provider\nName WILLIAMS, ASHLEY, N Specialty Pediatrics\nAddress 785HOOD FARMRD,CLAYTON,NC Provider NPI 1174255590\n275209027\nEmail awilliams@kidzcare.com\nPhone 910-423-7337\nFax (910) 480-3029 Facility Name KC Northside\nFacility Address 5617 RAMSEY ST, FAYETTEVILLE, NC, Facility Phone 910-423-7337\n28311-1423\nFacility Fax (910) 480-3029\nTo Provider\nName Autizum of Nc, Referral Specialty ABA Therapy\nAddress 1915 K.M.Wicker Memorial Dr, suite B,\nSanford, NC 27330\nEmail intake@autizum.com\nPhone 919-910-4058\nFax (919) 910-0792\nOther Referral Information\nReferral is valid\nfrom 10/15/2026until10/15/2027\nReasons Autism\nEVALUATEAND TREAT\nDiagnosis F84.0 - Autism spectrum\nUnit Type V (VISIT)\nElectronically signed by Ashley Nicole Williams, PA-C",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    },
+    {
+      "page_number": 4,
+      "text": "PatientName:YATES,JONAH,DOB:02/04/2022,Acc0untNo:919651\nProgress Note\nYATES, JONAH Z\nKidzCare 4Y8MOld,Male,DOB:02/04/2022,AccNo:919651\n268CRYSTAL SPRING DR,Sanford,NC-27332\nPEDIATRICS Home: 910-261-0350\nProvider WILLIAMS, ASHLEY PA-C\nFacility KC Wilmington\nTelephone Encounter\nAnswered\nBy WILLIAMS,ASHLEY N\nDate10/15/2026\nAssigned Time 04:11 PM\nTo WILLIAMS,ASHLEY N\nMessage Parent is requesting Occupational and ABA therapy due to pt being dx by Heart to Heart, parent dropped off\nevaluation paperwork to be reviewed.\nHistory of Present Illness\nHistory:\nPt is a 4yo male that was is in need of Occupational and ABA therapy due to pt being dx by Heart to Heart, parent dropped\noff evaluationpaperwork tobereviewed.\nAssessments\n1. Autism spectrum - F84.0 (Primary)\nTreatment\n1. Autism spectrum\nReferral To:Occupational Therapy\nReason: Pediatric Developmental Therapy|Autism\nReferral To:ABA Therapy.\nReason: Autism\nProvider:WILLIAMS,ASHLEY N10/15/2026\nNotegeneratedbyeClinicalWorksEMR/PMSoftware(www.eClinica/Works.com)",
+      "char_count": 1016,
+      "has_images": true,
+      "needs_ocr": false,
+      "raw_text": "PatientName:YATES,JONAH,DOB:02/04/2022，Acc0untNo:919651\nProgress Note\nYATES, JONAH Z\nKidzCare 4Y8MOld,Male,DOB:02/04/2022,AccNo:919651\n268CRYSTAL SPRING DR,Sanford,NC-27332\nPEDIATRICS Home: 910-261-0350\nProvider WILLIAMS, ASHLEY PA-C\nFacility  KC Wilmington\nTelephone Encounter\nAnswered\nBy WILLIAMS,ASHLEY N\nDate10/15/2026\nAssigned Time 04:11 PM\nTo WILLIAMS,ASHLEY N\nMessage Parent is requesting Occupational and ABA therapy due to pt being dx by Heart to Heart, parent dropped off\nevaluation paperwork to be reviewed.\nHistory of Present Illness\nHistory:\nPt is a 4yo male that was is in need of Occupational and ABA therapy due to pt being dx by Heart to Heart, parent dropped\noff evaluationpaperwork tobereviewed.\nAssessments\n1. Autism spectrum - F84.0 (Primary)\nTreatment\n1. Autism spectrum\nReferral To:Occupational Therapy\nReason: Pediatric Developmental Therapy|Autism\nReferral To:ABA Therapy.\nReason: Autism\nProvider:WILLIAMS,ASHLEY N10/15/2026\nNotegeneratedbyeClinicalWorksEMR/PMSoftware(www.eClinica/Works.com)",
+      "tables_markdown": [],
+      "section_title": "",
+      "extraction_method": "pymupdf"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b_p1_c0",
+      "document_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "FAXSHEET\nDate: 10/24/2026 01:00:53AM\nTo: Autizum of NC, Referral\nSubject: Referrals\nFax Number: (919)910-0792\nTo Company:\nFrom Name: Pickering,Christopher\nFrom Company: KC Northside\nFrom Facility: KC Northside\nSupport Contact: 910-423-7337\nNumber of Pages(s): 4\nThe documents accompanying this telecopy transmission\ncontain confidential information belonging to the sender\nthat may be legally privileged. The information is intended\nonly for the use of the individual(s) or entity named above.\nIf you are not the intended recipient, you are hereby\nnotified that any disclosure, copying, distribution, or taking\nof any action in reliance on the contents of this telecopied\ninformation is strictly prohibited. lf you have received this\ntelecopy in error, please immediately notify us by\ntelephone at the number above to arrange for return of the\noriginal document to us. Thank you.",
+      "char_count": 879,
+      "token_count": 208,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+        "total_pages": 4,
+        "format": "PDF 1.3",
+        "author": "https://imagemagick.org",
+        "creator": "https://imagemagick.org",
+        "producer": "https://imagemagick.org",
+        "creationDate": "D:20261024170403",
+        "modDate": "D:20261024170403",
+        "page_number": 1,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b_p2_c1",
+      "document_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b",
+      "page_number": 2,
+      "chunk_index": 1,
+      "text": "PatientName:YATES,JONAH,DOB:02/04/2022,Acc0untNo:919651\nFax Cover Letter\nSaturday, Oct 24, 2026\nTo,\nAutizum of NC, Referral\nWILLIAMS, ASHLEY,\n1915 K.M. Wicker Memorial Dr, suite B\nKC Northside 5617 RAMSEY S\nSanford NC\nFAYETTEVILLE N\n919-910-4058\n* 910-423-733\nSubject: Autism , EVALUATE AND\nTREAT REFERRALS\nJoin the Network\nInstantly connect with thousands of medical professionals and care providers and securely send and receive clinical information to further co-ordination of care.\nExchange Referrals and Patient Records electronically\nNo Papers, No Faxes.\nJoin the Network and get to\nMeaningful Use Stage 2.\nExchangeReferrals andPatient Recordselectronically\nTo join now, please visit\nwww.jointhenetwork.com\nPowered by eClinicalWorks",
+      "char_count": 738,
+      "token_count": 188,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+        "total_pages": 4,
+        "format": "PDF 1.3",
+        "author": "https://imagemagick.org",
+        "creator": "https://imagemagick.org",
+        "producer": "https://imagemagick.org",
+        "creationDate": "D:20261024170403",
+        "modDate": "D:20261024170403",
+        "page_number": 2,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b_p3_c2",
+      "document_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b",
+      "page_number": 3,
+      "chunk_index": 2,
+      "text": "Patient Name:YATES,JONAH,DOB:02/04/2022,Account No:919651\nYATES , JONAH Z DOB: 02/04/2022 (4 yo M) Acc No. 919651\nREFERRAL\nCreation Date: 10/15/2026 Priority: Routine\nPatient Information\nName YATES,JONAH Z Date of Birth 02/04/2022\nAddress 268CRYSTALSPRING DR,Sanford,NC Cell Phone 910-261-0350\n27332\nHome Phone 910-261-0350 Work Phone 910-261-0350\nEmail ID yatescynthiad2@gmail.com\nPrimary Insurance\nName HEALTHY BLUE MEDICAID (V) Subscriber YATES, JONAH Z\nName\nPhone 844-594-5072 Subscriber 268CRYSTAL SPRING DR,Sanford,NC\nAddress 27332\nSubscriber 02/04/2022 Subscriber 910-261-0350\nDOB Phone\nMembership GJN732405214\nNumber\nFrom Provider\nName WILLIAMS, ASHLEY, N Specialty Pediatrics",
+      "char_count": 684,
+      "token_count": 216,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+        "total_pages": 4,
+        "format": "PDF 1.3",
+        "author": "https://imagemagick.org",
+        "creator": "https://imagemagick.org",
+        "producer": "https://imagemagick.org",
+        "creationDate": "D:20261024170403",
+        "modDate": "D:20261024170403",
+        "page_number": 3,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b_p3_c3",
+      "document_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b",
+      "page_number": 3,
+      "chunk_index": 3,
+      "text": "DOB Phone\nMembership GJN732405214\nNumber\nFrom Provider\nName WILLIAMS, ASHLEY, N Specialty Pediatrics\nAddress 785HOOD FARMRD,CLAYTON,NC Provider NPI 1174255590\n275209027\nEmail awilliams@kidzcare.com\nPhone 910-423-7337\nFax (910) 480-3029 Facility Name KC Northside\nFacility Address 5617 RAMSEY ST, FAYETTEVILLE, NC, Facility Phone 910-423-7337\n28311-1423\nFacility Fax (910) 480-3029\nTo Provider\nName Autizum of Nc, Referral Specialty ABA Therapy\nAddress 1915 K.M.Wicker Memorial Dr, suite B,\nSanford, NC 27330\nEmail intake@autizum.com\nPhone 919-910-4058\nFax (919) 910-0792\nOther Referral Information\nReferral is valid\nfrom 10/15/2026until10/15/2027\nReasons Autism\nEVALUATEAND TREAT\nDiagnosis F84.0 - Autism spectrum\nUnit Type V (VISIT)",
+      "char_count": 733,
+      "token_count": 220,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+        "total_pages": 4,
+        "format": "PDF 1.3",
+        "author": "https://imagemagick.org",
+        "creator": "https://imagemagick.org",
+        "producer": "https://imagemagick.org",
+        "creationDate": "D:20261024170403",
+        "modDate": "D:20261024170403",
+        "page_number": 3,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b_p3_c4",
+      "document_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b",
+      "page_number": 3,
+      "chunk_index": 4,
+      "text": "Referral is valid\nfrom 10/15/2026until10/15/2027\nReasons Autism\nEVALUATEAND TREAT\nDiagnosis F84.0 - Autism spectrum\nUnit Type V (VISIT)\nElectronically signed by Ashley Nicole Williams, PA-C",
+      "char_count": 189,
+      "token_count": 49,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+        "total_pages": 4,
+        "format": "PDF 1.3",
+        "author": "https://imagemagick.org",
+        "creator": "https://imagemagick.org",
+        "producer": "https://imagemagick.org",
+        "creationDate": "D:20261024170403",
+        "modDate": "D:20261024170403",
+        "page_number": 3,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b_p4_c5",
+      "document_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b",
+      "page_number": 4,
+      "chunk_index": 5,
+      "text": "PatientName:YATES,JONAH,DOB:02/04/2022,Acc0untNo:919651\nProgress Note\nYATES, JONAH Z\nKidzCare 4Y8MOld,Male,DOB:02/04/2022,AccNo:919651\n268CRYSTAL SPRING DR,Sanford,NC-27332\nPEDIATRICS Home: 910-261-0350\nProvider WILLIAMS, ASHLEY PA-C\nFacility KC Wilmington\nTelephone Encounter\nAnswered\nBy WILLIAMS,ASHLEY N\nDate10/15/2026\nAssigned Time 04:11 PM\nTo WILLIAMS,ASHLEY N\nMessage Parent is requesting Occupational and ABA therapy due to pt being dx by Heart to Heart, parent dropped off\nevaluation paperwork to be reviewed.\nHistory of Present Illness\nHistory:\nPt is a 4yo male that was is in need of Occupational and ABA therapy due to pt being dx by Heart to Heart, parent dropped\noff evaluationpaperwork tobereviewed.\nAssessments\n1. Autism spectrum - F84.0 (Primary)\nTreatment\n1. Autism spectrum\nReferral To:Occupational Therapy",
+      "char_count": 824,
+      "token_count": 217,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+        "total_pages": 4,
+        "format": "PDF 1.3",
+        "author": "https://imagemagick.org",
+        "creator": "https://imagemagick.org",
+        "producer": "https://imagemagick.org",
+        "creationDate": "D:20261024170403",
+        "modDate": "D:20261024170403",
+        "page_number": 4,
+        "section_title": ""
+      }
+    },
+    {
+      "chunk_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b_p4_c6",
+      "document_id": "Referral_Form_-_Needs_MD_Signature_d039fdff040b",
+      "page_number": 4,
+      "chunk_index": 6,
+      "text": "off evaluationpaperwork tobereviewed.\nAssessments\n1. Autism spectrum - F84.0 (Primary)\nTreatment\n1. Autism spectrum\nReferral To:Occupational Therapy\nReason: Pediatric Developmental Therapy|Autism\nReferral To:ABA Therapy.\nReason: Autism\nProvider:WILLIAMS,ASHLEY N10/15/2026\nNotegeneratedbyeClinicalWorksEMR/PMSoftware(www.eClinica/Works.com)",
+      "char_count": 340,
+      "token_count": 90,
+      "section_title": "",
+      "extraction_method": "pymupdf",
+      "document_version": 1,
+      "metadata": {
+        "file_name": "Referral_Form_-_Needs_MD_Signature.pdf",
+        "total_pages": 4,
+        "format": "PDF 1.3",
+        "author": "https://imagemagick.org",
+        "creator": "https://imagemagick.org",
+        "producer": "https://imagemagick.org",
+        "creationDate": "D:20261024170403",
+        "modDate": "D:20261024170403",
+        "page_number": 4,
+        "section_title": ""
+      }
+    }
+  ]
+}
